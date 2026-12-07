@@ -1,7 +1,7 @@
 {
   "bankroll_start": 1000.0,
   "fake": true,
-  "bankroll": 610.16,
+  "bankroll": 743.92,
   "open": [
     {
       "id": "401898717:away:20261009T041003Z",
@@ -20,96 +20,6 @@
       "book": "DraftKings - Live Odds",
       "fair_prob": 0.1915,
       "edge": 0.0434
-    },
-    {
-      "id": "401873104:home:20261206T221247Z",
-      "placed_at": "2026-12-06T22:12:32Z",
-      "event_id": "401873104",
-      "league": "nfl",
-      "league_label": "NFL",
-      "matchup": "PHI @ ARI",
-      "market": "moneyline",
-      "side": "home",
-      "side_abbr": "ARI",
-      "line": null,
-      "odds_american": "+447",
-      "odds_decimal": 5.47,
-      "stake": 13.5,
-      "book": "DraftKings - Live Odds",
-      "fair_prob": 0.2627,
-      "edge": 0.0798
-    },
-    {
-      "id": "401873106:away:20261206T221247Z",
-      "placed_at": "2026-12-06T22:12:32Z",
-      "event_id": "401873106",
-      "league": "nfl",
-      "league_label": "NFL",
-      "matchup": "CAR @ MIN",
-      "market": "moneyline",
-      "side": "away",
-      "side_abbr": "CAR",
-      "line": null,
-      "odds_american": "+1300",
-      "odds_decimal": 14.0,
-      "stake": 13.23,
-      "book": "DraftKings - Live Odds",
-      "fair_prob": 0.1742,
-      "edge": 0.1028
-    },
-    {
-      "id": "401873105:home:20261206T221247Z",
-      "placed_at": "2026-12-06T22:12:32Z",
-      "event_id": "401873105",
-      "league": "nfl",
-      "league_label": "NFL",
-      "matchup": "BUF @ NE",
-      "market": "moneyline",
-      "side": "home",
-      "side_abbr": "NE",
-      "line": null,
-      "odds_american": "+362",
-      "odds_decimal": 4.62,
-      "stake": 12.97,
-      "book": "DraftKings",
-      "fair_prob": 0.294,
-      "edge": 0.0776
-    },
-    {
-      "id": "401937096:away:20261206T221247Z",
-      "placed_at": "2026-12-06T22:12:32Z",
-      "event_id": "401937096",
-      "league": "nba",
-      "league_label": "NBA",
-      "matchup": "PHX @ HOU",
-      "market": "moneyline",
-      "side": "away",
-      "side_abbr": "PHX",
-      "line": null,
-      "odds_american": "+1400",
-      "odds_decimal": 15.0,
-      "stake": 12.71,
-      "book": "DraftKings - Live Odds",
-      "fair_prob": 0.146,
-      "edge": 0.0793
-    },
-    {
-      "id": "401892871:away:20261206T221247Z",
-      "placed_at": "2026-12-06T22:12:32Z",
-      "event_id": "401892871",
-      "league": "nhl",
-      "league_label": "NHL",
-      "matchup": "SJ @ PIT",
-      "market": "moneyline",
-      "side": "away",
-      "side_abbr": "SJ",
-      "line": null,
-      "odds_american": "+114",
-      "odds_decimal": 2.14,
-      "stake": 12.45,
-      "book": "DraftKings",
-      "fair_prob": 0.5656,
-      "edge": 0.0983
     }
   ],
   "settled": [
@@ -5677,6 +5587,111 @@
       "graded_at": "2026-12-05T08:42:47Z",
       "final_score": "SJ 3 @ NYI 2",
       "profit": 27.22
+    },
+    {
+      "id": "401873104:home:20261206T221247Z",
+      "placed_at": "2026-12-06T22:12:32Z",
+      "event_id": "401873104",
+      "league": "nfl",
+      "league_label": "NFL",
+      "matchup": "PHI @ ARI",
+      "market": "moneyline",
+      "side": "home",
+      "side_abbr": "ARI",
+      "line": null,
+      "odds_american": "+447",
+      "odds_decimal": 5.47,
+      "stake": 13.5,
+      "book": "DraftKings - Live Odds",
+      "fair_prob": 0.2627,
+      "edge": 0.0798,
+      "graded_at": "2026-12-07T03:41:21Z",
+      "final_score": "PHI 38 @ ARI 39",
+      "profit": 60.34
+    },
+    {
+      "id": "401873106:away:20261206T221247Z",
+      "placed_at": "2026-12-06T22:12:32Z",
+      "event_id": "401873106",
+      "league": "nfl",
+      "league_label": "NFL",
+      "matchup": "CAR @ MIN",
+      "market": "moneyline",
+      "side": "away",
+      "side_abbr": "CAR",
+      "line": null,
+      "odds_american": "+1300",
+      "odds_decimal": 14.0,
+      "stake": 13.23,
+      "book": "DraftKings - Live Odds",
+      "fair_prob": 0.1742,
+      "edge": 0.1028,
+      "graded_at": "2026-12-07T03:41:21Z",
+      "final_score": "CAR 17 @ MIN 30",
+      "profit": -13.23
+    },
+    {
+      "id": "401873105:home:20261206T221247Z",
+      "placed_at": "2026-12-06T22:12:32Z",
+      "event_id": "401873105",
+      "league": "nfl",
+      "league_label": "NFL",
+      "matchup": "BUF @ NE",
+      "market": "moneyline",
+      "side": "home",
+      "side_abbr": "NE",
+      "line": null,
+      "odds_american": "+362",
+      "odds_decimal": 4.62,
+      "stake": 12.97,
+      "book": "DraftKings",
+      "fair_prob": 0.294,
+      "edge": 0.0776,
+      "graded_at": "2026-12-07T03:41:21Z",
+      "final_score": "BUF 24 @ NE 26",
+      "profit": 46.95
+    },
+    {
+      "id": "401937096:away:20261206T221247Z",
+      "placed_at": "2026-12-06T22:12:32Z",
+      "event_id": "401937096",
+      "league": "nba",
+      "league_label": "NBA",
+      "matchup": "PHX @ HOU",
+      "market": "moneyline",
+      "side": "away",
+      "side_abbr": "PHX",
+      "line": null,
+      "odds_american": "+1400",
+      "odds_decimal": 15.0,
+      "stake": 12.71,
+      "book": "DraftKings - Live Odds",
+      "fair_prob": 0.146,
+      "edge": 0.0793,
+      "graded_at": "2026-12-07T03:41:21Z",
+      "final_score": "PHX 110 @ HOU 121",
+      "profit": -12.71
+    },
+    {
+      "id": "401892871:away:20261206T221247Z",
+      "placed_at": "2026-12-06T22:12:32Z",
+      "event_id": "401892871",
+      "league": "nhl",
+      "league_label": "NHL",
+      "matchup": "SJ @ PIT",
+      "market": "moneyline",
+      "side": "away",
+      "side_abbr": "SJ",
+      "line": null,
+      "odds_american": "+114",
+      "odds_decimal": 2.14,
+      "stake": 12.45,
+      "book": "DraftKings",
+      "fair_prob": 0.5656,
+      "edge": 0.0983,
+      "graded_at": "2026-12-07T03:41:21Z",
+      "final_score": "SJ 2 @ PIT 3",
+      "profit": -12.45
     }
   ],
   "equity": [
@@ -6691,85 +6706,25 @@
     {
       "t": "2026-12-06T22:12:47Z",
       "bankroll": 610.16
+    },
+    {
+      "t": "2026-12-07T03:41:23Z",
+      "bankroll": 743.92
     }
   ],
   "consensus": {
-    "401873103": {
-      "h": 0.9468085106382979,
-      "a": 0.09345794392523364
-    },
-    "401873104": {
-      "h": 0.2759095232634228,
-      "a": 0.7745507060333761
-    },
-    "401873106": {
-      "h": 0.8643034114732229,
-      "a": 0.18234185169669043
-    },
-    "401873105": {
-      "h": 0.30983801145091466,
-      "a": 0.7440313435839163
-    },
     "401873107": {
-      "h": 0.47393364928909953,
-      "a": 0.5670995670995671
+      "h": 0.4300170176947428,
+      "a": 0.6243141147599747
     },
     "401873108": {
-      "h": 0.7668997668997669,
-      "a": 0.273972602739726
-    },
-    "401937096": {
-      "h": 0.8880718954248366,
-      "a": 0.1518167456556082
-    },
-    "401937097": {
-      "h": 0.5670995670995671,
-      "a": 0.47619047619047616
-    },
-    "401937098": {
-      "h": 0.5215311004784688,
-      "a": 0.5215311004784688
-    },
-    "401937099": {
-      "h": 0.7925311203319502,
-      "a": 0.24813895781637718
-    },
-    "401937100": {
-      "h": 0.7549019607843137,
-      "a": 0.28653295128939826
-    },
-    "401937101": {
-      "h": 0.5475113122171946,
-      "a": 0.49261083743842365
+      "h": 0.7542997542997543,
+      "a": 0.2857142857142857
     },
     "401937102": {
-      "h": 0.9029126213592233,
-      "a": 0.1388888888888889
-    },
-    "401892871": {
-      "h": 0.4567255679769203,
-      "a": 0.5947559709241952
-    },
-    "401892872": {
-      "h": 0.5603864734299517,
-      "a": 0.49419279907084784
-    },
-    "401892873": {
-      "h": 0.5412844036697247,
-      "a": 0.504950495049505
-    },
-    "401892874": {
-      "h": 0.35714285714285715,
-      "a": 0.6855345911949685
-    },
-    "401892875": {
-      "h": 0.5967741935483871,
-      "a": 0.44642857142857145
-    },
-    "401892876": {
-      "h": 0.4166666666666667,
-      "a": 0.6240601503759399
+      "h": 0.8979591836734694,
+      "a": 0.1430615164520744
     }
   },
-  "updated_at": "2026-12-06T22:12:47Z"
+  "updated_at": "2026-12-07T03:41:23Z"
 }
