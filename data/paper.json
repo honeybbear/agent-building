@@ -1,7 +1,7 @@
 {
   "bankroll_start": 1000.0,
   "fake": true,
-  "bankroll": 743.92,
+  "bankroll": 729.04,
   "open": [
     {
       "id": "401898717:away:20261009T041003Z",
@@ -20,6 +20,24 @@
       "book": "DraftKings - Live Odds",
       "fair_prob": 0.1915,
       "edge": 0.0434
+    },
+    {
+      "id": "401892880:home:20261208T035650Z",
+      "placed_at": "2026-12-08T03:56:36Z",
+      "event_id": "401892880",
+      "league": "nhl",
+      "league_label": "NHL",
+      "matchup": "WSH @ VAN",
+      "market": "moneyline",
+      "side": "home",
+      "side_abbr": "VAN",
+      "line": null,
+      "odds_american": "+1300",
+      "odds_decimal": 14.0,
+      "stake": 14.88,
+      "book": "Draft Kings - Live Odds",
+      "fair_prob": 0.1754,
+      "edge": 0.104
     }
   ],
   "settled": [
@@ -6714,13 +6732,21 @@
     {
       "t": "2026-12-07T14:34:24Z",
       "bankroll": 743.92
+    },
+    {
+      "t": "2026-12-08T03:56:50Z",
+      "bankroll": 729.04
     }
   ],
   "consensus": {
     "401873108": {
-      "h": 0.7422680412371134,
-      "a": 0.29850746268656714
+      "h": 0.7333333333333333,
+      "a": 0.3076923076923077
+    },
+    "401892880": {
+      "h": 0.1827731092436975,
+      "a": 0.8592203441449673
     }
   },
-  "updated_at": "2026-12-07T14:34:24Z"
+  "updated_at": "2026-12-08T03:56:50Z"
 }
