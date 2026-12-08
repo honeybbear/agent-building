@@ -20,24 +20,6 @@
       "book": "DraftKings - Live Odds",
       "fair_prob": 0.1915,
       "edge": 0.0434
-    },
-    {
-      "id": "401892880:home:20261208T035650Z",
-      "placed_at": "2026-12-08T03:56:36Z",
-      "event_id": "401892880",
-      "league": "nhl",
-      "league_label": "NHL",
-      "matchup": "WSH @ VAN",
-      "market": "moneyline",
-      "side": "home",
-      "side_abbr": "VAN",
-      "line": null,
-      "odds_american": "+1300",
-      "odds_decimal": 14.0,
-      "stake": 14.88,
-      "book": "Draft Kings - Live Odds",
-      "fair_prob": 0.1754,
-      "edge": 0.104
     }
   ],
   "settled": [
@@ -5710,6 +5692,27 @@
       "graded_at": "2026-12-07T03:41:21Z",
       "final_score": "SJ 2 @ PIT 3",
       "profit": -12.45
+    },
+    {
+      "id": "401892880:home:20261208T035650Z",
+      "placed_at": "2026-12-08T03:56:36Z",
+      "event_id": "401892880",
+      "league": "nhl",
+      "league_label": "NHL",
+      "matchup": "WSH @ VAN",
+      "market": "moneyline",
+      "side": "home",
+      "side_abbr": "VAN",
+      "line": null,
+      "odds_american": "+1300",
+      "odds_decimal": 14.0,
+      "stake": 14.88,
+      "book": "Draft Kings - Live Odds",
+      "fair_prob": 0.1754,
+      "edge": 0.104,
+      "graded_at": "2026-12-08T15:11:17Z",
+      "final_score": "WSH 4 @ VAN 2",
+      "profit": -14.88
     }
   ],
   "equity": [
@@ -6736,17 +6739,12 @@
     {
       "t": "2026-12-08T03:56:50Z",
       "bankroll": 729.04
+    },
+    {
+      "t": "2026-12-08T15:11:18Z",
+      "bankroll": 729.04
     }
   ],
-  "consensus": {
-    "401873108": {
-      "h": 0.7333333333333333,
-      "a": 0.3076923076923077
-    },
-    "401892880": {
-      "h": 0.1827731092436975,
-      "a": 0.8592203441449673
-    }
-  },
-  "updated_at": "2026-12-08T03:56:50Z"
+  "consensus": {},
+  "updated_at": "2026-12-08T15:11:18Z"
 }
