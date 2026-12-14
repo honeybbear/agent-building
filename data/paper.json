@@ -1,7 +1,7 @@
 {
   "bankroll_start": 1000.0,
   "fake": true,
-  "bankroll": 583.77,
+  "bankroll": 635.94,
   "open": [
     {
       "id": "401898717:away:20261009T041003Z",
@@ -74,60 +74,6 @@
       "book": "DraftKings",
       "fair_prob": 0.5473,
       "edge": 0.0473
-    },
-    {
-      "id": "401910100:away:20261213T235840Z",
-      "placed_at": "2026-12-13T23:58:27Z",
-      "event_id": "401910100",
-      "league": "nba",
-      "league_label": "NBA",
-      "matchup": "DET @ IND",
-      "market": "moneyline",
-      "side": "away",
-      "side_abbr": "DET",
-      "line": null,
-      "odds_american": "+372",
-      "odds_decimal": 4.72,
-      "stake": 12.4,
-      "book": "Draft Kings - Live Odds",
-      "fair_prob": 0.3565,
-      "edge": 0.1446
-    },
-    {
-      "id": "401910101:home:20261213T235840Z",
-      "placed_at": "2026-12-13T23:58:27Z",
-      "event_id": "401910101",
-      "league": "nba",
-      "league_label": "NBA",
-      "matchup": "HOU @ CHI",
-      "market": "moneyline",
-      "side": "home",
-      "side_abbr": "CHI",
-      "line": null,
-      "odds_american": "+329",
-      "odds_decimal": 4.29,
-      "stake": 12.16,
-      "book": "Draft Kings",
-      "fair_prob": 0.3088,
-      "edge": 0.0757
-    },
-    {
-      "id": "401892923:away:20261213T235840Z",
-      "placed_at": "2026-12-13T23:58:27Z",
-      "event_id": "401892923",
-      "league": "nhl",
-      "league_label": "NHL",
-      "matchup": "CBJ @ NYR",
-      "market": "moneyline",
-      "side": "away",
-      "side_abbr": "CBJ",
-      "line": null,
-      "odds_american": "+110",
-      "odds_decimal": 2.1,
-      "stake": 11.91,
-      "book": "Draft Kings",
-      "fair_prob": 0.5484,
-      "edge": 0.0722
     }
   ],
   "settled": [
@@ -5926,6 +5872,69 @@
       "graded_at": "2026-12-13T08:02:44Z",
       "final_score": "MTL 5 @ CBJ 2",
       "profit": -12.66
+    },
+    {
+      "id": "401910100:away:20261213T235840Z",
+      "placed_at": "2026-12-13T23:58:27Z",
+      "event_id": "401910100",
+      "league": "nba",
+      "league_label": "NBA",
+      "matchup": "DET @ IND",
+      "market": "moneyline",
+      "side": "away",
+      "side_abbr": "DET",
+      "line": null,
+      "odds_american": "+372",
+      "odds_decimal": 4.72,
+      "stake": 12.4,
+      "book": "Draft Kings - Live Odds",
+      "fair_prob": 0.3565,
+      "edge": 0.1446,
+      "graded_at": "2026-12-14T13:10:22Z",
+      "final_score": "DET 108 @ IND 122",
+      "profit": -12.4
+    },
+    {
+      "id": "401910101:home:20261213T235840Z",
+      "placed_at": "2026-12-13T23:58:27Z",
+      "event_id": "401910101",
+      "league": "nba",
+      "league_label": "NBA",
+      "matchup": "HOU @ CHI",
+      "market": "moneyline",
+      "side": "home",
+      "side_abbr": "CHI",
+      "line": null,
+      "odds_american": "+329",
+      "odds_decimal": 4.29,
+      "stake": 12.16,
+      "book": "Draft Kings",
+      "fair_prob": 0.3088,
+      "edge": 0.0757,
+      "graded_at": "2026-12-14T13:10:22Z",
+      "final_score": "HOU 107 @ CHI 115",
+      "profit": 40.01
+    },
+    {
+      "id": "401892923:away:20261213T235840Z",
+      "placed_at": "2026-12-13T23:58:27Z",
+      "event_id": "401892923",
+      "league": "nhl",
+      "league_label": "NHL",
+      "matchup": "CBJ @ NYR",
+      "market": "moneyline",
+      "side": "away",
+      "side_abbr": "CBJ",
+      "line": null,
+      "odds_american": "+110",
+      "odds_decimal": 2.1,
+      "stake": 11.91,
+      "book": "Draft Kings",
+      "fair_prob": 0.5484,
+      "edge": 0.0722,
+      "graded_at": "2026-12-14T13:10:22Z",
+      "final_score": "CBJ 1 @ NYR 2",
+      "profit": -11.91
     }
   ],
   "equity": [
@@ -6992,57 +7001,21 @@
     {
       "t": "2026-12-13T23:58:40Z",
       "bankroll": 583.77
+    },
+    {
+      "t": "2026-12-14T13:10:24Z",
+      "bankroll": 635.94
     }
   ],
   "consensus": {
-    "401873118": {
-      "h": 0.6402877697841727,
-      "a": 0.40160642570281124
-    },
-    "401873120": {
-      "h": 0.7032640949554896,
-      "a": 0.33783783783783783
-    },
-    "401873121": {
-      "h": 0.8242530755711776,
-      "a": 0.2159827213822894
-    },
-    "401873122": {
-      "h": 0.44052863436123346,
-      "a": 0.601593625498008
-    },
     "401873123": {
-      "h": 0.7395833333333334,
-      "a": 0.30120481927710846
+      "h": 0.7409326424870466,
+      "a": 0.2994011976047904
     },
-    "401910100": {
-      "h": 0.6740767468858837,
-      "a": 0.37337406385494676
-    },
-    "401910101": {
-      "h": 0.32488344988344986,
-      "a": 0.7271677086164718
-    },
-    "401910102": {
-      "h": 0.813780260707635,
-      "a": 0.22727272727272727
-    },
-    "401910103": {
-      "h": 0.39215686274509803,
-      "a": 0.6491228070175439
-    },
-    "401892923": {
-      "h": 0.47491638795986624,
-      "a": 0.5768049155145929
-    },
-    "401892924": {
-      "h": 0.574468085106383,
-      "a": 0.4672897196261682
-    },
-    "401892925": {
-      "h": 0.4878048780487805,
-      "a": 0.5555555555555556
+    "401879205": {
+      "h": 0.23809523809523808,
+      "a": 0.5348837209302325
     }
   },
-  "updated_at": "2026-12-13T23:58:40Z"
+  "updated_at": "2026-12-14T13:10:24Z"
 }
