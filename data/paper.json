@@ -1,7 +1,7 @@
 {
   "bankroll_start": 1000.0,
   "fake": true,
-  "bankroll": 635.94,
+  "bankroll": 610.76,
   "open": [
     {
       "id": "401898717:away:20261009T041003Z",
@@ -74,6 +74,42 @@
       "book": "DraftKings",
       "fair_prob": 0.5473,
       "edge": 0.0473
+    },
+    {
+      "id": "401910116:home:20261216T045515Z",
+      "placed_at": "2026-12-16T04:54:59Z",
+      "event_id": "401910116",
+      "league": "nba",
+      "league_label": "NBA",
+      "matchup": "DEN @ POR",
+      "market": "moneyline",
+      "side": "home",
+      "side_abbr": "POR",
+      "line": null,
+      "odds_american": "+209",
+      "odds_decimal": 3.09,
+      "stake": 12.72,
+      "book": "Draft Kings - Live Odds",
+      "fair_prob": 0.3851,
+      "edge": 0.0615
+    },
+    {
+      "id": "401892941:home:20261216T045515Z",
+      "placed_at": "2026-12-16T04:54:59Z",
+      "event_id": "401892941",
+      "league": "nhl",
+      "league_label": "NHL",
+      "matchup": "WSH @ DAL",
+      "market": "moneyline",
+      "side": "home",
+      "side_abbr": "DAL",
+      "line": null,
+      "odds_american": "+240",
+      "odds_decimal": 3.4,
+      "stake": 12.46,
+      "book": "Draft Kings - Live Odds",
+      "fair_prob": 0.3963,
+      "edge": 0.1022
     }
   ],
   "settled": [
@@ -7009,8 +7045,21 @@
     {
       "t": "2026-12-15T10:55:31Z",
       "bankroll": 635.94
+    },
+    {
+      "t": "2026-12-16T04:55:15Z",
+      "bankroll": 610.76
     }
   ],
-  "consensus": {},
-  "updated_at": "2026-12-15T10:55:31Z"
+  "consensus": {
+    "401910116": {
+      "h": 0.40453074433656955,
+      "a": 0.6458516564057462
+    },
+    "401892941": {
+      "h": 0.4177010253642741,
+      "a": 0.6361961777573106
+    }
+  },
+  "updated_at": "2026-12-16T04:55:15Z"
 }
