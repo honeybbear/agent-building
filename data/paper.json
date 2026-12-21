@@ -1,7 +1,7 @@
 {
   "bankroll_start": 1000.0,
   "fake": true,
-  "bankroll": 633.73,
+  "bankroll": 718.1,
   "open": [
     {
       "id": "401898717:away:20261009T041003Z",
@@ -74,96 +74,6 @@
       "book": "DraftKings",
       "fair_prob": 0.5473,
       "edge": 0.0473
-    },
-    {
-      "id": "401910152:away:20261221T005302Z",
-      "placed_at": "2026-12-21T00:52:38Z",
-      "event_id": "401910152",
-      "league": "nba",
-      "league_label": "NBA",
-      "matchup": "UTAH @ CLE",
-      "market": "moneyline",
-      "side": "away",
-      "side_abbr": "UTAH",
-      "line": null,
-      "odds_american": "+250",
-      "odds_decimal": 3.5,
-      "stake": 14.02,
-      "book": "DraftKings",
-      "fair_prob": 0.4301,
-      "edge": 0.1444
-    },
-    {
-      "id": "401910153:away:20261221T005302Z",
-      "placed_at": "2026-12-21T00:52:38Z",
-      "event_id": "401910153",
-      "league": "nba",
-      "league_label": "NBA",
-      "matchup": "SAC @ MIA",
-      "market": "moneyline",
-      "side": "away",
-      "side_abbr": "SAC",
-      "line": null,
-      "odds_american": "+2900",
-      "odds_decimal": 30.0,
-      "stake": 13.74,
-      "book": "DraftKings - Live Odds",
-      "fair_prob": 0.0906,
-      "edge": 0.0573
-    },
-    {
-      "id": "401892972:away:20261221T005302Z",
-      "placed_at": "2026-12-21T00:52:38Z",
-      "event_id": "401892972",
-      "league": "nhl",
-      "league_label": "NHL",
-      "matchup": "LA @ BUF",
-      "market": "moneyline",
-      "side": "away",
-      "side_abbr": "LA",
-      "line": null,
-      "odds_american": "+340",
-      "odds_decimal": 4.4,
-      "stake": 13.47,
-      "book": "DraftKings - Live Odds",
-      "fair_prob": 0.3304,
-      "edge": 0.1031
-    },
-    {
-      "id": "401892974:away:20261221T005302Z",
-      "placed_at": "2026-12-21T00:52:38Z",
-      "event_id": "401892974",
-      "league": "nhl",
-      "league_label": "NHL",
-      "matchup": "NSH @ NJ",
-      "market": "moneyline",
-      "side": "away",
-      "side_abbr": "NSH",
-      "line": null,
-      "odds_american": "+260",
-      "odds_decimal": 3.6,
-      "stake": 13.2,
-      "book": "DraftKings - Live Odds",
-      "fair_prob": 0.3388,
-      "edge": 0.0611
-    },
-    {
-      "id": "401892975:home:20261221T005302Z",
-      "placed_at": "2026-12-21T00:52:38Z",
-      "event_id": "401892975",
-      "league": "nhl",
-      "league_label": "NHL",
-      "matchup": "NYR @ NYI",
-      "market": "moneyline",
-      "side": "home",
-      "side_abbr": "NYI",
-      "line": null,
-      "odds_american": "+185",
-      "odds_decimal": 2.85,
-      "stake": 12.93,
-      "book": "DraftKings - Live Odds",
-      "fair_prob": 0.417,
-      "edge": 0.0661
     }
   ],
   "settled": [
@@ -6445,6 +6355,111 @@
       "graded_at": "2026-12-21T00:53:00Z",
       "final_score": "PHX 105 @ MEM 96",
       "profit": 41.98
+    },
+    {
+      "id": "401910152:away:20261221T005302Z",
+      "placed_at": "2026-12-21T00:52:38Z",
+      "event_id": "401910152",
+      "league": "nba",
+      "league_label": "NBA",
+      "matchup": "UTAH @ CLE",
+      "market": "moneyline",
+      "side": "away",
+      "side_abbr": "UTAH",
+      "line": null,
+      "odds_american": "+250",
+      "odds_decimal": 3.5,
+      "stake": 14.02,
+      "book": "DraftKings",
+      "fair_prob": 0.4301,
+      "edge": 0.1444,
+      "graded_at": "2026-12-21T06:45:29Z",
+      "final_score": "UTAH 115 @ CLE 119",
+      "profit": -14.02
+    },
+    {
+      "id": "401910153:away:20261221T005302Z",
+      "placed_at": "2026-12-21T00:52:38Z",
+      "event_id": "401910153",
+      "league": "nba",
+      "league_label": "NBA",
+      "matchup": "SAC @ MIA",
+      "market": "moneyline",
+      "side": "away",
+      "side_abbr": "SAC",
+      "line": null,
+      "odds_american": "+2900",
+      "odds_decimal": 30.0,
+      "stake": 13.74,
+      "book": "DraftKings - Live Odds",
+      "fair_prob": 0.0906,
+      "edge": 0.0573,
+      "graded_at": "2026-12-21T06:45:29Z",
+      "final_score": "SAC 107 @ MIA 119",
+      "profit": -13.74
+    },
+    {
+      "id": "401892972:away:20261221T005302Z",
+      "placed_at": "2026-12-21T00:52:38Z",
+      "event_id": "401892972",
+      "league": "nhl",
+      "league_label": "NHL",
+      "matchup": "LA @ BUF",
+      "market": "moneyline",
+      "side": "away",
+      "side_abbr": "LA",
+      "line": null,
+      "odds_american": "+340",
+      "odds_decimal": 4.4,
+      "stake": 13.47,
+      "book": "DraftKings - Live Odds",
+      "fair_prob": 0.3304,
+      "edge": 0.1031,
+      "graded_at": "2026-12-21T06:45:29Z",
+      "final_score": "LA 2 @ BUF 5",
+      "profit": -13.47
+    },
+    {
+      "id": "401892974:away:20261221T005302Z",
+      "placed_at": "2026-12-21T00:52:38Z",
+      "event_id": "401892974",
+      "league": "nhl",
+      "league_label": "NHL",
+      "matchup": "NSH @ NJ",
+      "market": "moneyline",
+      "side": "away",
+      "side_abbr": "NSH",
+      "line": null,
+      "odds_american": "+260",
+      "odds_decimal": 3.6,
+      "stake": 13.2,
+      "book": "DraftKings - Live Odds",
+      "fair_prob": 0.3388,
+      "edge": 0.0611,
+      "graded_at": "2026-12-21T06:45:29Z",
+      "final_score": "NSH 3 @ NJ 2",
+      "profit": 34.32
+    },
+    {
+      "id": "401892975:home:20261221T005302Z",
+      "placed_at": "2026-12-21T00:52:38Z",
+      "event_id": "401892975",
+      "league": "nhl",
+      "league_label": "NHL",
+      "matchup": "NYR @ NYI",
+      "market": "moneyline",
+      "side": "home",
+      "side_abbr": "NYI",
+      "line": null,
+      "odds_american": "+185",
+      "odds_decimal": 2.85,
+      "stake": 12.93,
+      "book": "DraftKings - Live Odds",
+      "fair_prob": 0.417,
+      "edge": 0.0661,
+      "graded_at": "2026-12-21T06:45:29Z",
+      "final_score": "NYR 3 @ NYI 4",
+      "profit": 23.92
     }
   ],
   "equity": [
@@ -7615,65 +7630,17 @@
     {
       "t": "2026-12-21T00:53:02Z",
       "bankroll": 633.73
+    },
+    {
+      "t": "2026-12-21T06:45:31Z",
+      "bankroll": 718.1
     }
   ],
   "consensus": {
-    "401873138": {
-      "h": 0.6575342465753424,
-      "a": 0.38461538461538464
-    },
     "401873139": {
-      "h": 0.8552821997105644,
-      "a": 0.18484288354898337
-    },
-    "401910152": {
-      "h": 0.599972833469166,
-      "a": 0.4527430744160782
-    },
-    "401910153": {
-      "h": 0.9388697296695961,
-      "a": 0.09358974358974359
-    },
-    "401910154": {
-      "h": 0.48233142096948534,
-      "a": 0.571188188677197
-    },
-    "401910155": {
-      "h": 0.24591149591149591,
-      "a": 0.8029819780764229
-    },
-    "401910156": {
-      "h": 0.7647058823529411,
-      "a": 0.27624309392265195
-    },
-    "401910157": {
-      "h": 0.2785515320334262,
-      "a": 0.7624703087885986
-    },
-    "401910158": {
-      "h": 0.39215686274509803,
-      "a": 0.6491228070175439
-    },
-    "401892972": {
-      "h": 0.7039007092198581,
-      "a": 0.34728122344944773
-    },
-    "401892974": {
-      "h": 0.6952259164535379,
-      "a": 0.356280193236715
-    },
-    "401892975": {
-      "h": 0.4395895398874545,
-      "a": 0.6146878483835005
-    },
-    "401892976": {
-      "h": 0.5831524099001303,
-      "a": 0.4672897196261682
-    },
-    "401892977": {
-      "h": 0.797979797979798,
-      "a": 0.24390243902439024
+      "h": 0.8591549295774648,
+      "a": 0.18181818181818182
     }
   },
-  "updated_at": "2026-12-21T00:53:02Z"
+  "updated_at": "2026-12-21T06:45:31Z"
 }
