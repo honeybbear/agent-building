@@ -1,7 +1,7 @@
 {
   "bankroll_start": 1000.0,
   "fake": true,
-  "bankroll": 664.51,
+  "bankroll": 797.51,
   "open": [
     {
       "id": "401898717:away:20261009T041003Z",
@@ -74,78 +74,6 @@
       "book": "DraftKings",
       "fair_prob": 0.5473,
       "edge": 0.0473
-    },
-    {
-      "id": "401873139:away:20261222T040148Z",
-      "placed_at": "2026-12-22T04:01:33Z",
-      "event_id": "401873139",
-      "league": "nfl",
-      "league_label": "NFL",
-      "matchup": "NE @ KC",
-      "market": "moneyline",
-      "side": "away",
-      "side_abbr": "NE",
-      "line": null,
-      "odds_american": "+970",
-      "odds_decimal": 10.7,
-      "stake": 12.43,
-      "book": "DraftKings - Live Odds",
-      "fair_prob": 0.1248,
-      "edge": 0.0314
-    },
-    {
-      "id": "401910168:home:20261222T040148Z",
-      "placed_at": "2026-12-22T04:01:33Z",
-      "event_id": "401910168",
-      "league": "nba",
-      "league_label": "NBA",
-      "matchup": "DEN @ LAC",
-      "market": "moneyline",
-      "side": "home",
-      "side_abbr": "LAC",
-      "line": null,
-      "odds_american": "+569",
-      "odds_decimal": 6.69,
-      "stake": 13.76,
-      "book": "DraftKings - Live Odds",
-      "fair_prob": 0.1827,
-      "edge": 0.0332
-    },
-    {
-      "id": "401892981:away:20261222T040148Z",
-      "placed_at": "2026-12-22T04:01:33Z",
-      "event_id": "401892981",
-      "league": "nhl",
-      "league_label": "NHL",
-      "matchup": "UTA @ VAN",
-      "market": "moneyline",
-      "side": "away",
-      "side_abbr": "UTA",
-      "line": null,
-      "odds_american": "+575",
-      "odds_decimal": 6.75,
-      "stake": 13.84,
-      "book": "DraftKings - Live Odds",
-      "fair_prob": 0.4256,
-      "edge": 0.2775
-    },
-    {
-      "id": "401892982:away:20261222T040148Z",
-      "placed_at": "2026-12-22T04:01:33Z",
-      "event_id": "401892982",
-      "league": "nhl",
-      "league_label": "NHL",
-      "matchup": "CAR @ VGK",
-      "market": "moneyline",
-      "side": "away",
-      "side_abbr": "CAR",
-      "line": null,
-      "odds_american": "+500",
-      "odds_decimal": 6.0,
-      "stake": 13.56,
-      "book": "DraftKings - Live Odds",
-      "fair_prob": 0.374,
-      "edge": 0.2073
     }
   ],
   "settled": [
@@ -6532,6 +6460,90 @@
       "graded_at": "2026-12-21T06:45:29Z",
       "final_score": "NYR 3 @ NYI 4",
       "profit": 23.92
+    },
+    {
+      "id": "401873139:away:20261222T040148Z",
+      "placed_at": "2026-12-22T04:01:33Z",
+      "event_id": "401873139",
+      "league": "nfl",
+      "league_label": "NFL",
+      "matchup": "NE @ KC",
+      "market": "moneyline",
+      "side": "away",
+      "side_abbr": "NE",
+      "line": null,
+      "odds_american": "+970",
+      "odds_decimal": 10.7,
+      "stake": 12.43,
+      "book": "DraftKings - Live Odds",
+      "fair_prob": 0.1248,
+      "edge": 0.0314,
+      "graded_at": "2026-12-22T11:55:17Z",
+      "final_score": "NE 23 @ KC 20",
+      "profit": 120.57
+    },
+    {
+      "id": "401910168:home:20261222T040148Z",
+      "placed_at": "2026-12-22T04:01:33Z",
+      "event_id": "401910168",
+      "league": "nba",
+      "league_label": "NBA",
+      "matchup": "DEN @ LAC",
+      "market": "moneyline",
+      "side": "home",
+      "side_abbr": "LAC",
+      "line": null,
+      "odds_american": "+569",
+      "odds_decimal": 6.69,
+      "stake": 13.76,
+      "book": "DraftKings - Live Odds",
+      "fair_prob": 0.1827,
+      "edge": 0.0332,
+      "graded_at": "2026-12-22T11:55:17Z",
+      "final_score": "DEN 126 @ LAC 88",
+      "profit": -13.76
+    },
+    {
+      "id": "401892981:away:20261222T040148Z",
+      "placed_at": "2026-12-22T04:01:33Z",
+      "event_id": "401892981",
+      "league": "nhl",
+      "league_label": "NHL",
+      "matchup": "UTA @ VAN",
+      "market": "moneyline",
+      "side": "away",
+      "side_abbr": "UTA",
+      "line": null,
+      "odds_american": "+575",
+      "odds_decimal": 6.75,
+      "stake": 13.84,
+      "book": "DraftKings - Live Odds",
+      "fair_prob": 0.4256,
+      "edge": 0.2775,
+      "graded_at": "2026-12-22T11:55:17Z",
+      "final_score": "UTA 1 @ VAN 5",
+      "profit": -13.84
+    },
+    {
+      "id": "401892982:away:20261222T040148Z",
+      "placed_at": "2026-12-22T04:01:33Z",
+      "event_id": "401892982",
+      "league": "nhl",
+      "league_label": "NHL",
+      "matchup": "CAR @ VGK",
+      "market": "moneyline",
+      "side": "away",
+      "side_abbr": "CAR",
+      "line": null,
+      "odds_american": "+500",
+      "odds_decimal": 6.0,
+      "stake": 13.56,
+      "book": "DraftKings - Live Odds",
+      "fair_prob": 0.374,
+      "edge": 0.2073,
+      "graded_at": "2026-12-22T11:55:17Z",
+      "final_score": "CAR 1 @ VGK 4",
+      "profit": -13.56
     }
   ],
   "equity": [
@@ -7718,29 +7730,12 @@
     {
       "t": "2026-12-22T04:01:48Z",
       "bankroll": 664.51
+    },
+    {
+      "t": "2026-12-22T11:55:19Z",
+      "bankroll": 797.51
     }
   ],
-  "consensus": {
-    "401873139": {
-      "h": 0.9166666666666667,
-      "a": 0.13076258540799499
-    },
-    "401910167": {
-      "h": 0.8003793191380849,
-      "a": 0.24819772162488002
-    },
-    "401910168": {
-      "h": 0.19074769628804983,
-      "a": 0.8535597445084904
-    },
-    "401892981": {
-      "h": 0.6016346837242359,
-      "a": 0.4458689458689459
-    },
-    "401892982": {
-      "h": 0.656919351834606,
-      "a": 0.3924936386768448
-    }
-  },
-  "updated_at": "2026-12-22T04:01:48Z"
+  "consensus": {},
+  "updated_at": "2026-12-22T11:55:19Z"
 }

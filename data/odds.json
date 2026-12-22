@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T04:01:33Z",
+  "fetched_at": "2026-12-22T11:54:58Z",
   "source": "ESPN public API (site.api.espn.com + sports.core.api.espn.com) - free, no key",
   "leagues": {
     "nfl": {
@@ -1187,7 +1187,7 @@
           "name": "New England Patriots at Kansas City Chiefs",
           "short_name": "NE @ KC",
           "date": "2026-12-22T01:15Z",
-          "status": "live",
+          "status": "final",
           "three_way": false,
           "home": {
             "abbr": "KC",
@@ -1246,39 +1246,41 @@
             },
             {
               "provider": "DraftKings - Live Odds",
-              "details": "KC -7.5",
+              "details": "NE -2.5",
               "home": {
-                "ml": "-2500",
-                "spread_odds": "+191",
                 "open": {
                   "ml": "-810",
                   "spread_odds": "-115",
                   "point_spread": "-11.5"
                 },
                 "current": {
-                  "ml": "-2500",
-                  "spread_odds": "+191",
-                  "point_spread": "-7.5"
+                  "point_spread": "+2.5"
+                },
+                "close": {
+                  "ml": "+800",
+                  "spread_odds": "+1640",
+                  "point_spread": "+2.5"
                 }
               },
               "away": {
-                "ml": "+970",
-                "spread_odds": "-260",
                 "open": {
                   "ml": "+487",
                   "spread_odds": "-115",
                   "point_spread": "+11.5"
                 },
                 "current": {
-                  "ml": "+970",
-                  "spread_odds": "-260",
-                  "point_spread": "+7.5"
+                  "point_spread": "-2.5"
+                },
+                "close": {
+                  "ml": "-1740",
+                  "spread_odds": "-10000",
+                  "point_spread": "-2.5"
                 }
               },
-              "spread": -7.5,
-              "total": 36.5,
-              "over_odds": "+114",
-              "under_odds": "-150"
+              "spread": 2.5,
+              "total": null,
+              "over_odds": null,
+              "under_odds": null
             }
           ]
         }
@@ -1931,7 +1933,7 @@
           "name": "Indiana Pacers at Los Angeles Lakers",
           "short_name": "IND @ LAL",
           "date": "2026-12-22T03:00Z",
-          "status": "live",
+          "status": "final",
           "three_way": false,
           "home": {
             "abbr": "LAL",
@@ -1990,39 +1992,41 @@
             },
             {
               "provider": "DraftKings - Live Odds",
-              "details": "LAL -7.5",
+              "details": "LAL -1.5",
               "home": {
-                "ml": "-396",
-                "spread_odds": "-119",
                 "open": {
                   "ml": "-422",
                   "spread_odds": "-120",
                   "point_spread": "-9.5"
                 },
                 "current": {
-                  "ml": "-396",
-                  "spread_odds": "-119",
-                  "point_spread": "-7.5"
+                  "point_spread": "-1.5"
+                },
+                "close": {
+                  "ml": "-266",
+                  "spread_odds": "+524",
+                  "point_spread": "-1.5"
                 }
               },
               "away": {
-                "ml": "+288",
-                "spread_odds": "-109",
                 "open": {
                   "ml": "+305",
                   "spread_odds": "-108",
                   "point_spread": "+9.5"
                 },
                 "current": {
-                  "ml": "+288",
-                  "spread_odds": "-109",
-                  "point_spread": "+7.5"
+                  "point_spread": "+1.5"
+                },
+                "close": {
+                  "ml": "+199",
+                  "spread_odds": "-780",
+                  "point_spread": "+1.5"
                 }
               },
-              "spread": -7.5,
-              "total": 226.5,
-              "over_odds": "-118",
-              "under_odds": "-110"
+              "spread": -1.5,
+              "total": 217.5,
+              "over_odds": null,
+              "under_odds": null
             }
           ]
         },
@@ -2033,7 +2037,7 @@
           "name": "Denver Nuggets at LA Clippers",
           "short_name": "DEN @ LAC",
           "date": "2026-12-22T03:30Z",
-          "status": "live",
+          "status": "final",
           "three_way": false,
           "home": {
             "abbr": "LAC",
@@ -2089,42 +2093,6 @@
               "total": 229.5,
               "over_odds": "-112",
               "under_odds": "-108"
-            },
-            {
-              "provider": "DraftKings - Live Odds",
-              "details": "DEN -15.5",
-              "home": {
-                "ml": "+569",
-                "spread_odds": "-118",
-                "open": {
-                  "ml": "+329",
-                  "spread_odds": "-116",
-                  "point_spread": "+10.5"
-                },
-                "current": {
-                  "ml": "+569",
-                  "spread_odds": "-118",
-                  "point_spread": "+15.5"
-                }
-              },
-              "away": {
-                "ml": "-880",
-                "spread_odds": "-109",
-                "open": {
-                  "ml": "-459",
-                  "spread_odds": "-111",
-                  "point_spread": "-10.5"
-                },
-                "current": {
-                  "ml": "-880",
-                  "spread_odds": "-109",
-                  "point_spread": "-15.5"
-                }
-              },
-              "spread": 15.5,
-              "total": 228.5,
-              "over_odds": "-119",
-              "under_odds": "-109"
             }
           ]
         }
@@ -2649,7 +2617,7 @@
           "name": "Utah Mammoth at Vancouver Canucks",
           "short_name": "UTA @ VAN",
           "date": "2026-12-22T02:00Z",
-          "status": "live",
+          "status": "final",
           "three_way": false,
           "home": {
             "abbr": "VAN",
@@ -2705,42 +2673,6 @@
               "total": 6.5,
               "over_odds": "-110",
               "under_odds": "-110"
-            },
-            {
-              "provider": "DraftKings - Live Odds",
-              "details": "VAN -950",
-              "home": {
-                "ml": "-950",
-                "spread_odds": "-120",
-                "open": {
-                  "ml": "+200",
-                  "spread_odds": "-115",
-                  "point_spread": "+1.5"
-                },
-                "current": {
-                  "ml": "-950",
-                  "spread_odds": "-120",
-                  "point_spread": "-2.5"
-                }
-              },
-              "away": {
-                "ml": "+575",
-                "spread_odds": "-110",
-                "open": {
-                  "ml": "-270",
-                  "spread_odds": "-115",
-                  "point_spread": "-1.5"
-                },
-                "current": {
-                  "ml": "+575",
-                  "spread_odds": "-110",
-                  "point_spread": "+2.5"
-                }
-              },
-              "spread": -2.5,
-              "total": 5.5,
-              "over_odds": "+100",
-              "under_odds": "-130"
             }
           ]
         },
@@ -2751,7 +2683,7 @@
           "name": "Carolina Hurricanes at Vegas Golden Knights",
           "short_name": "CAR @ VGK",
           "date": "2026-12-22T03:00Z",
-          "status": "live",
+          "status": "final",
           "three_way": false,
           "home": {
             "abbr": "VGK",
@@ -2807,42 +2739,6 @@
               "total": 6.5,
               "over_odds": "+105",
               "under_odds": "-125"
-            },
-            {
-              "provider": "DraftKings - Live Odds",
-              "details": "VGK -810",
-              "home": {
-                "ml": "-810",
-                "spread_odds": "-154",
-                "open": {
-                  "ml": "+130",
-                  "spread_odds": "-188",
-                  "point_spread": "+1.5"
-                },
-                "current": {
-                  "ml": "-810",
-                  "spread_odds": "-154",
-                  "point_spread": "-2.5"
-                }
-              },
-              "away": {
-                "ml": "+500",
-                "spread_odds": "+120",
-                "open": {
-                  "ml": "-166",
-                  "spread_odds": "+145",
-                  "point_spread": "-1.5"
-                },
-                "current": {
-                  "ml": "+500",
-                  "spread_odds": "+120",
-                  "point_spread": "+2.5"
-                }
-              },
-              "spread": -2.5,
-              "total": 7.5,
-              "over_odds": "+114",
-              "under_odds": "-145"
             }
           ]
         }
