@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T23:07:03Z",
+  "fetched_at": "2026-12-26T03:13:23Z",
   "source": "ESPN public API (site.api.espn.com + sports.core.api.espn.com) - free, no key",
   "leagues": {
     "nfl": {
@@ -145,7 +145,7 @@
           "name": "Buffalo Bills at Denver Broncos",
           "short_name": "BUF @ DEN",
           "date": "2026-12-25T21:30Z",
-          "status": "live",
+          "status": "final",
           "three_way": false,
           "home": {
             "abbr": "DEN",
@@ -204,39 +204,41 @@
             },
             {
               "provider": "DraftKings - Live Odds",
-              "details": "BUF -4.5",
+              "details": "BUF -3.5",
               "home": {
-                "ml": "+203",
-                "spread_odds": "-114",
                 "open": {
                   "ml": "+133",
                   "spread_odds": "-133",
                   "point_spread": "+3.5"
                 },
                 "current": {
-                  "ml": "+203",
-                  "spread_odds": "-114",
-                  "point_spread": "+4.5"
+                  "point_spread": "+3.5"
+                },
+                "close": {
+                  "ml": "+143",
+                  "spread_odds": "+136",
+                  "point_spread": "+3.5"
                 }
               },
               "away": {
-                "ml": "-279",
-                "spread_odds": "-115",
                 "open": {
                   "ml": "-177",
                   "spread_odds": "+101",
                   "point_spread": "-3.5"
                 },
                 "current": {
-                  "ml": "-279",
-                  "spread_odds": "-115",
-                  "point_spread": "-4.5"
+                  "point_spread": "-3.5"
+                },
+                "close": {
+                  "ml": "-191",
+                  "spread_odds": "-183",
+                  "point_spread": "-3.5"
                 }
               },
-              "spread": 4.5,
-              "total": 45.5,
-              "over_odds": "-113",
-              "under_odds": "-116"
+              "spread": 3.5,
+              "total": 44.5,
+              "over_odds": null,
+              "under_odds": null
             }
           ]
         },
@@ -247,7 +249,7 @@
           "name": "Los Angeles Rams at Seattle Seahawks",
           "short_name": "LAR @ SEA",
           "date": "2026-12-26T01:15Z",
-          "status": "upcoming",
+          "status": "live",
           "three_way": false,
           "home": {
             "abbr": "SEA",
@@ -263,7 +265,7 @@
               "details": "SEA -3.5",
               "home": {
                 "ml": "-201",
-                "spread_odds": "-117",
+                "spread_odds": "-113",
                 "open": {
                   "ml": "-120",
                   "spread_odds": "-105",
@@ -271,13 +273,18 @@
                 },
                 "current": {
                   "ml": "-201",
-                  "spread_odds": "-117",
+                  "spread_odds": "-113",
+                  "point_spread": "-3.5"
+                },
+                "close": {
+                  "ml": "-201",
+                  "spread_odds": "-113",
                   "point_spread": "-3.5"
                 }
               },
               "away": {
                 "ml": "+168",
-                "spread_odds": "-102",
+                "spread_odds": "-106",
                 "open": {
                   "ml": "+100",
                   "spread_odds": "-115",
@@ -285,14 +292,55 @@
                 },
                 "current": {
                   "ml": "+168",
-                  "spread_odds": "-102",
+                  "spread_odds": "-106",
+                  "point_spread": "+3.5"
+                },
+                "close": {
+                  "ml": "+168",
+                  "spread_odds": "-106",
                   "point_spread": "+3.5"
                 }
               },
               "spread": -3.5,
-              "total": 38.5,
-              "over_odds": "-105",
-              "under_odds": "-114"
+              "total": 37.5,
+              "over_odds": "-115",
+              "under_odds": "-105"
+            },
+            {
+              "provider": "DraftKings - Live Odds",
+              "details": "SEA -3.5",
+              "home": {
+                "ml": "-206",
+                "spread_odds": "+111",
+                "open": {
+                  "ml": "-228",
+                  "spread_odds": "-107",
+                  "point_spread": "-4.5"
+                },
+                "current": {
+                  "ml": "-206",
+                  "spread_odds": "+111",
+                  "point_spread": "-3.5"
+                }
+              },
+              "away": {
+                "ml": "+154",
+                "spread_odds": "-147",
+                "open": {
+                  "ml": "+169",
+                  "spread_odds": "-123",
+                  "point_spread": "+4.5"
+                },
+                "current": {
+                  "ml": "+154",
+                  "spread_odds": "-147",
+                  "point_spread": "+3.5"
+                }
+              },
+              "spread": -3.5,
+              "total": 39.5,
+              "over_odds": "-110",
+              "under_odds": "-120"
             }
           ]
         },
@@ -318,7 +366,7 @@
               "provider": "DraftKings",
               "details": "CIN -8.5",
               "home": {
-                "ml": "+334",
+                "ml": "+335",
                 "spread_odds": "-110",
                 "open": {
                   "ml": "+105",
@@ -326,13 +374,13 @@
                   "point_spread": "+1.5"
                 },
                 "current": {
-                  "ml": "+334",
+                  "ml": "+335",
                   "spread_odds": "-110",
                   "point_spread": "+8.5"
                 }
               },
               "away": {
-                "ml": "-426",
+                "ml": "-427",
                 "spread_odds": "-109",
                 "open": {
                   "ml": "-125",
@@ -340,15 +388,15 @@
                   "point_spread": "-1.5"
                 },
                 "current": {
-                  "ml": "-426",
+                  "ml": "-427",
                   "spread_odds": "-109",
                   "point_spread": "-8.5"
                 }
               },
               "spread": 8.5,
               "total": 53.5,
-              "over_odds": "-115",
-              "under_odds": "-104"
+              "over_odds": "-108",
+              "under_odds": "-111"
             }
           ]
         },
@@ -374,7 +422,7 @@
               "provider": "DraftKings",
               "details": "MIN -7",
               "home": {
-                "ml": "-328",
+                "ml": "-331",
                 "spread_odds": "-112",
                 "open": {
                   "ml": "-142",
@@ -382,13 +430,13 @@
                   "point_spread": "-2.5"
                 },
                 "current": {
-                  "ml": "-328",
+                  "ml": "-331",
                   "spread_odds": "-112",
                   "point_spread": "-7"
                 }
               },
               "away": {
-                "ml": "+265",
+                "ml": "+267",
                 "spread_odds": "-107",
                 "open": {
                   "ml": "+120",
@@ -396,7 +444,7 @@
                   "point_spread": "+2.5"
                 },
                 "current": {
-                  "ml": "+265",
+                  "ml": "+267",
                   "spread_odds": "-107",
                   "point_spread": "+7"
                 }
@@ -556,7 +604,7 @@
                 }
               },
               "away": {
-                "ml": "+222",
+                "ml": "+223",
                 "spread_odds": "-112",
                 "open": {
                   "ml": "+205",
@@ -564,7 +612,7 @@
                   "point_spread": "+5.5"
                 },
                 "current": {
-                  "ml": "+222",
+                  "ml": "+223",
                   "spread_odds": "-112",
                   "point_spread": "+6.5"
                 }
@@ -598,7 +646,7 @@
               "provider": "DraftKings",
               "details": "NYJ -3",
               "home": {
-                "ml": "-152",
+                "ml": "-150",
                 "spread_odds": "-105",
                 "open": {
                   "ml": "+230",
@@ -606,13 +654,13 @@
                   "point_spread": "+6.5"
                 },
                 "current": {
-                  "ml": "-152",
+                  "ml": "-150",
                   "spread_odds": "-105",
                   "point_spread": "-3"
                 }
               },
               "away": {
-                "ml": "+128",
+                "ml": "+127",
                 "spread_odds": "-114",
                 "open": {
                   "ml": "-285",
@@ -620,7 +668,7 @@
                   "point_spread": "-6.5"
                 },
                 "current": {
-                  "ml": "+128",
+                  "ml": "+127",
                   "spread_odds": "-114",
                   "point_spread": "+3"
                 }
@@ -652,36 +700,36 @@
           "books": [
             {
               "provider": "DraftKings",
-              "details": "CAR -3",
+              "details": "CAR -2.5",
               "home": {
-                "ml": "+128",
-                "spread_odds": "-118",
+                "ml": "+126",
+                "spread_odds": "-101",
                 "open": {
                   "ml": "-192",
                   "spread_odds": "-110",
                   "point_spread": "-3.5"
                 },
                 "current": {
-                  "ml": "+128",
-                  "spread_odds": "-118",
-                  "point_spread": "+3"
+                  "ml": "+126",
+                  "spread_odds": "-101",
+                  "point_spread": "+2.5"
                 }
               },
               "away": {
-                "ml": "-151",
-                "spread_odds": "-101",
+                "ml": "-150",
+                "spread_odds": "-118",
                 "open": {
                   "ml": "+160",
                   "spread_odds": "-110",
                   "point_spread": "+3.5"
                 },
                 "current": {
-                  "ml": "-151",
-                  "spread_odds": "-101",
-                  "point_spread": "-3"
+                  "ml": "-150",
+                  "spread_odds": "-118",
+                  "point_spread": "-2.5"
                 }
               },
-              "spread": 3.0,
+              "spread": 2.5,
               "total": 42.5,
               "over_odds": "-119",
               "under_odds": "-101"
@@ -766,7 +814,7 @@
               "provider": "DraftKings",
               "details": "LV -3",
               "home": {
-                "ml": "-155",
+                "ml": "-157",
                 "spread_odds": "-105",
                 "open": {
                   "ml": "-125",
@@ -774,13 +822,13 @@
                   "point_spread": "-1.5"
                 },
                 "current": {
-                  "ml": "-155",
+                  "ml": "-157",
                   "spread_odds": "-105",
                   "point_spread": "-3"
                 }
               },
               "away": {
-                "ml": "+130",
+                "ml": "+133",
                 "spread_odds": "-114",
                 "open": {
                   "ml": "+105",
@@ -788,7 +836,7 @@
                   "point_spread": "+1.5"
                 },
                 "current": {
-                  "ml": "+130",
+                  "ml": "+133",
                   "spread_odds": "-114",
                   "point_spread": "+3"
                 }
@@ -820,39 +868,39 @@
           "books": [
             {
               "provider": "DraftKings",
-              "details": "SF -3",
+              "details": "SF -2.5",
               "home": {
-                "ml": "+137",
-                "spread_odds": "-113",
+                "ml": "+129",
+                "spread_odds": "-103",
                 "open": {
                   "ml": "-155",
                   "spread_odds": "-118",
                   "point_spread": "-2.5"
                 },
                 "current": {
-                  "ml": "+137",
-                  "spread_odds": "-113",
-                  "point_spread": "+3"
+                  "ml": "+129",
+                  "spread_odds": "-103",
+                  "point_spread": "+2.5"
                 }
               },
               "away": {
-                "ml": "-163",
-                "spread_odds": "-106",
+                "ml": "-153",
+                "spread_odds": "-116",
                 "open": {
                   "ml": "+130",
                   "spread_odds": "-102",
                   "point_spread": "+2.5"
                 },
                 "current": {
-                  "ml": "-163",
-                  "spread_odds": "-106",
-                  "point_spread": "-3"
+                  "ml": "-153",
+                  "spread_odds": "-116",
+                  "point_spread": "-2.5"
                 }
               },
-              "spread": 3.0,
-              "total": 47.5,
-              "over_odds": "-101",
-              "under_odds": "-119"
+              "spread": 2.5,
+              "total": 46.5,
+              "over_odds": "-119",
+              "under_odds": "-101"
             }
           ]
         },
@@ -1145,7 +1193,7 @@
           "name": "Philadelphia 76ers at Los Angeles Lakers",
           "short_name": "PHI @ LAL",
           "date": "2026-12-25T22:00Z",
-          "status": "live",
+          "status": "final",
           "three_way": false,
           "home": {
             "abbr": "LAL",
@@ -1201,42 +1249,6 @@
               "total": 218.5,
               "over_odds": "-106",
               "under_odds": "-114"
-            },
-            {
-              "provider": "DraftKings - Live Odds",
-              "details": "LAL -3.5",
-              "home": {
-                "ml": "-167",
-                "spread_odds": "-109",
-                "open": {
-                  "ml": "-141",
-                  "spread_odds": "-110",
-                  "point_spread": "-2.5"
-                },
-                "current": {
-                  "ml": "-167",
-                  "spread_odds": "-109",
-                  "point_spread": "-3.5"
-                }
-              },
-              "away": {
-                "ml": "+129",
-                "spread_odds": "-119",
-                "open": {
-                  "ml": "+109",
-                  "spread_odds": "-117",
-                  "point_spread": "+2.5"
-                },
-                "current": {
-                  "ml": "+129",
-                  "spread_odds": "-119",
-                  "point_spread": "+3.5"
-                }
-              },
-              "spread": -3.5,
-              "total": 225.5,
-              "over_odds": "-120",
-              "under_odds": "-108"
             }
           ]
         },
@@ -1247,7 +1259,7 @@
           "name": "Oklahoma City Thunder at Minnesota Timberwolves",
           "short_name": "OKC @ MIN",
           "date": "2026-12-26T01:00Z",
-          "status": "upcoming",
+          "status": "live",
           "three_way": false,
           "home": {
             "abbr": "MIN",
@@ -1260,39 +1272,85 @@
           "books": [
             {
               "provider": "DraftKings",
-              "details": "MIN -4.5",
+              "details": "MIN -3.5",
               "home": {
-                "ml": "-178",
-                "spread_odds": "-106",
+                "ml": "-173",
+                "spread_odds": "-114",
                 "open": {
                   "ml": "+142",
                   "spread_odds": "-102",
                   "point_spread": "+3.5"
                 },
                 "current": {
-                  "ml": "-178",
-                  "spread_odds": "-106",
-                  "point_spread": "-4.5"
+                  "ml": "-173",
+                  "spread_odds": "-114",
+                  "point_spread": "-3.5"
+                },
+                "close": {
+                  "ml": "-173",
+                  "spread_odds": "-114",
+                  "point_spread": "-3.5"
                 }
               },
               "away": {
-                "ml": "+149",
-                "spread_odds": "-114",
+                "ml": "+145",
+                "spread_odds": "-106",
                 "open": {
                   "ml": "-170",
                   "spread_odds": "-118",
                   "point_spread": "-3.5"
                 },
                 "current": {
-                  "ml": "+149",
-                  "spread_odds": "-114",
-                  "point_spread": "+4.5"
+                  "ml": "+145",
+                  "spread_odds": "-106",
+                  "point_spread": "+3.5"
+                },
+                "close": {
+                  "ml": "+145",
+                  "spread_odds": "-106",
+                  "point_spread": "+3.5"
                 }
               },
-              "spread": -4.5,
+              "spread": -3.5,
               "total": 223.5,
               "over_odds": "-112",
               "under_odds": "-108"
+            },
+            {
+              "provider": "DraftKings - Live Odds",
+              "details": "OKC -3.5",
+              "home": {
+                "ml": "+205",
+                "spread_odds": "-106",
+                "open": {
+                  "ml": "-201",
+                  "spread_odds": "-119",
+                  "point_spread": "-4.5"
+                },
+                "current": {
+                  "ml": "+205",
+                  "spread_odds": "-106",
+                  "point_spread": "+3.5"
+                }
+              },
+              "away": {
+                "ml": "-274",
+                "spread_odds": "-123",
+                "open": {
+                  "ml": "+153",
+                  "spread_odds": "-108",
+                  "point_spread": "+4.5"
+                },
+                "current": {
+                  "ml": "-274",
+                  "spread_odds": "-123",
+                  "point_spread": "-3.5"
+                }
+              },
+              "spread": 3.5,
+              "total": 219.5,
+              "over_odds": "-110",
+              "under_odds": "-117"
             }
           ]
         },
@@ -1316,9 +1374,9 @@
           "books": [
             {
               "provider": "DraftKings",
-              "details": "DEN -4.5",
+              "details": "DEN -3.5",
               "home": {
-                "ml": "+155",
+                "ml": "+131",
                 "spread_odds": "-110",
                 "open": {
                   "ml": "+114",
@@ -1326,13 +1384,13 @@
                   "point_spread": "+2.5"
                 },
                 "current": {
-                  "ml": "+155",
+                  "ml": "+131",
                   "spread_odds": "-110",
-                  "point_spread": "+4.5"
+                  "point_spread": "+3.5"
                 }
               },
               "away": {
-                "ml": "-185",
+                "ml": "-156",
                 "spread_odds": "-110",
                 "open": {
                   "ml": "-135",
@@ -1340,12 +1398,12 @@
                   "point_spread": "-2.5"
                 },
                 "current": {
-                  "ml": "-185",
+                  "ml": "-156",
                   "spread_odds": "-110",
-                  "point_spread": "-4.5"
+                  "point_spread": "-3.5"
                 }
               },
-              "spread": 4.5,
+              "spread": 3.5,
               "total": 235.5,
               "over_odds": "-113",
               "under_odds": "-107"
@@ -1912,9 +1970,9 @@
           "books": [
             {
               "provider": "DraftKings",
-              "details": "CAR -325",
+              "details": "CAR -345",
               "home": {
-                "ml": "-325",
+                "ml": "-345",
                 "spread_odds": "-130",
                 "open": {
                   "ml": "-298",
@@ -1922,13 +1980,13 @@
                   "point_spread": "-1.5"
                 },
                 "current": {
-                  "ml": "-325",
+                  "ml": "-345",
                   "spread_odds": "-130",
                   "point_spread": "-1.5"
                 }
               },
               "away": {
-                "ml": "+260",
+                "ml": "+275",
                 "spread_odds": "+110",
                 "open": {
                   "ml": "+240",
@@ -1936,7 +1994,7 @@
                   "point_spread": "+1.5"
                 },
                 "current": {
-                  "ml": "+260",
+                  "ml": "+275",
                   "spread_odds": "+110",
                   "point_spread": "+1.5"
                 }
@@ -2582,7 +2640,7 @@
                 }
               },
               "away": {
-                "ml": "+210",
+                "ml": "+220",
                 "spread_odds": "-155",
                 "open": {
                   "ml": "+235",
@@ -2590,7 +2648,7 @@
                   "point_spread": "+0.5"
                 },
                 "current": {
-                  "ml": "+210",
+                  "ml": "+220",
                   "spread_odds": "-155",
                   "point_spread": "+0.5"
                 }
@@ -2598,7 +2656,7 @@
               "spread": -0.5,
               "total": 2.5,
               "over_odds": "-135",
-              "under_odds": "+105"
+              "under_odds": "+110"
             },
             {
               "provider": "Bet 365",
