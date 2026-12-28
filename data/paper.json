@@ -1,7 +1,7 @@
 {
   "bankroll_start": 1000.0,
   "fake": true,
-  "bankroll": 673.54,
+  "bankroll": 596.64,
   "open": [
     {
       "id": "401898717:away:20261009T041003Z",
@@ -76,40 +76,112 @@
       "edge": 0.0473
     },
     {
-      "id": "401873152:away:20261227T224459Z",
-      "placed_at": "2026-12-27T22:44:45Z",
-      "event_id": "401873152",
+      "id": "401873154:home:20261228T023719Z",
+      "placed_at": "2026-12-28T02:37:05Z",
+      "event_id": "401873154",
       "league": "nfl",
       "league_label": "NFL",
-      "matchup": "TEN @ LV",
-      "market": "moneyline",
-      "side": "away",
-      "side_abbr": "TEN",
-      "line": null,
-      "odds_american": "+640",
-      "odds_decimal": 7.4,
-      "stake": 14.03,
-      "book": "DraftKings - Live Odds",
-      "fair_prob": 0.2901,
-      "edge": 0.155
-    },
-    {
-      "id": "401910195:home:20261227T224459Z",
-      "placed_at": "2026-12-27T22:44:45Z",
-      "event_id": "401910195",
-      "league": "nba",
-      "league_label": "NBA",
-      "matchup": "OKC @ HOU",
+      "matchup": "JAX @ DAL",
       "market": "moneyline",
       "side": "home",
-      "side_abbr": "HOU",
+      "side_abbr": "DAL",
       "line": null,
-      "odds_american": "+1200",
-      "odds_decimal": 13.0,
-      "stake": 13.75,
+      "odds_american": "+257",
+      "odds_decimal": 3.57,
+      "stake": 13.47,
       "book": "DraftKings - Live Odds",
-      "fair_prob": 0.4869,
-      "edge": 0.41
+      "fair_prob": 0.3335,
+      "edge": 0.0534
+    },
+    {
+      "id": "401910203:away:20261228T023719Z",
+      "placed_at": "2026-12-28T02:37:05Z",
+      "event_id": "401910203",
+      "league": "nba",
+      "league_label": "NBA",
+      "matchup": "IND @ DEN",
+      "market": "moneyline",
+      "side": "away",
+      "side_abbr": "IND",
+      "line": null,
+      "odds_american": "+2800",
+      "odds_decimal": 29.0,
+      "stake": 13.2,
+      "book": "DraftKings - Live Odds",
+      "fair_prob": 0.112,
+      "edge": 0.0775
+    },
+    {
+      "id": "401910204:away:20261228T023719Z",
+      "placed_at": "2026-12-28T02:37:05Z",
+      "event_id": "401910204",
+      "league": "nba",
+      "league_label": "NBA",
+      "matchup": "MIN @ GS",
+      "market": "moneyline",
+      "side": "away",
+      "side_abbr": "MIN",
+      "line": null,
+      "odds_american": "+413",
+      "odds_decimal": 5.13,
+      "stake": 12.94,
+      "book": "DraftKings - Live Odds",
+      "fair_prob": 0.3369,
+      "edge": 0.142
+    },
+    {
+      "id": "401910205:home:20261228T023719Z",
+      "placed_at": "2026-12-28T02:37:05Z",
+      "event_id": "401910205",
+      "league": "nba",
+      "league_label": "NBA",
+      "matchup": "PHI @ LAC",
+      "market": "moneyline",
+      "side": "home",
+      "side_abbr": "LAC",
+      "line": null,
+      "odds_american": "+381",
+      "odds_decimal": 4.81,
+      "stake": 12.68,
+      "book": "DraftKings",
+      "fair_prob": 0.2434,
+      "edge": 0.0355
+    },
+    {
+      "id": "401893010:home:20261228T023719Z",
+      "placed_at": "2026-12-28T02:37:05Z",
+      "event_id": "401893010",
+      "league": "nhl",
+      "league_label": "NHL",
+      "matchup": "OTT @ NYI",
+      "market": "moneyline",
+      "side": "home",
+      "side_abbr": "NYI",
+      "line": null,
+      "odds_american": "+164",
+      "odds_decimal": 2.64,
+      "stake": 12.43,
+      "book": "DraftKings",
+      "fair_prob": 0.5832,
+      "edge": 0.2044
+    },
+    {
+      "id": "401893011:home:20261228T023719Z",
+      "placed_at": "2026-12-28T02:37:05Z",
+      "event_id": "401893011",
+      "league": "nhl",
+      "league_label": "NHL",
+      "matchup": "COL @ ANA",
+      "market": "moneyline",
+      "side": "home",
+      "side_abbr": "ANA",
+      "line": null,
+      "odds_american": "+160",
+      "odds_decimal": 2.6,
+      "stake": 12.18,
+      "book": "DraftKings",
+      "fair_prob": 0.4801,
+      "edge": 0.0955
     }
   ],
   "settled": [
@@ -6811,6 +6883,48 @@
       "graded_at": "2026-12-27T22:44:58Z",
       "final_score": "NE 0 @ NYJ 34",
       "profit": -14.31
+    },
+    {
+      "id": "401873152:away:20261227T224459Z",
+      "placed_at": "2026-12-27T22:44:45Z",
+      "event_id": "401873152",
+      "league": "nfl",
+      "league_label": "NFL",
+      "matchup": "TEN @ LV",
+      "market": "moneyline",
+      "side": "away",
+      "side_abbr": "TEN",
+      "line": null,
+      "odds_american": "+640",
+      "odds_decimal": 7.4,
+      "stake": 14.03,
+      "book": "DraftKings - Live Odds",
+      "fair_prob": 0.2901,
+      "edge": 0.155,
+      "graded_at": "2026-12-28T02:37:18Z",
+      "final_score": "TEN 10 @ LV 16",
+      "profit": -14.03
+    },
+    {
+      "id": "401910195:home:20261227T224459Z",
+      "placed_at": "2026-12-27T22:44:45Z",
+      "event_id": "401910195",
+      "league": "nba",
+      "league_label": "NBA",
+      "matchup": "OKC @ HOU",
+      "market": "moneyline",
+      "side": "home",
+      "side_abbr": "HOU",
+      "line": null,
+      "odds_american": "+1200",
+      "odds_decimal": 13.0,
+      "stake": 13.75,
+      "book": "DraftKings - Live Odds",
+      "fair_prob": 0.4869,
+      "edge": 0.41,
+      "graded_at": "2026-12-28T02:37:18Z",
+      "final_score": "OKC 119 @ HOU 102",
+      "profit": -13.75
     }
   ],
   "equity": [
@@ -8093,97 +8207,53 @@
     {
       "t": "2026-12-27T22:44:59Z",
       "bankroll": 673.54
+    },
+    {
+      "t": "2026-12-28T02:37:19Z",
+      "bankroll": 596.64
     }
   ],
   "consensus": {
-    "401873152": {
-      "h": 0.7450882450882451,
-      "a": 0.3045343922121173
-    },
-    "401873153": {
-      "h": 0.5292609618104668,
-      "a": 0.5258000719165767
-    },
     "401873154": {
-      "h": 0.40816326530612246,
-      "a": 0.6336996336996337
+      "h": 0.3510264865439847,
+      "a": 0.7014016846538562
     },
     "401873155": {
-      "h": 0.7429305912596401,
-      "a": 0.2976190476190476
-    },
-    "401910195": {
-      "h": 0.505994005994006,
-      "a": 0.5331914893617021
-    },
-    "401910196": {
-      "h": 0.7987927565392354,
-      "a": 0.24213075060532688
-    },
-    "401910197": {
-      "h": 0.8031496062992126,
-      "a": 0.2375296912114014
-    },
-    "401910198": {
-      "h": 0.8095238095238095,
-      "a": 0.23094688221709006
-    },
-    "401910199": {
-      "h": 0.7706422018348624,
-      "a": 0.2702702702702703
-    },
-    "401910200": {
-      "h": 0.4366812227074236,
-      "a": 0.6047430830039525
-    },
-    "401910201": {
-      "h": 0.5454545454545454,
-      "a": 0.4975124378109453
-    },
-    "401910202": {
-      "h": 0.6240601503759399,
-      "a": 0.4166666666666667
+      "h": 0.7630331753554502,
+      "a": 0.2770083102493075
     },
     "401910203": {
-      "h": 0.8389694041867954,
-      "a": 0.20161290322580644
+      "h": 0.91704638482569,
+      "a": 0.11566657616073853
     },
     "401910204": {
-      "h": 0.5192307692307693,
-      "a": 0.5215311004784688
+      "h": 0.6934191355026712,
+      "a": 0.35236784772388485
     },
     "401910205": {
-      "h": 0.24752475247524752,
-      "a": 0.7933884297520661
+      "h": 0.25546525546525545,
+      "a": 0.7942781571567935
     },
     "401910206": {
-      "h": 0.5670995670995671,
-      "a": 0.47393364928909953
-    },
-    "401893007": {
-      "h": 0.574468085106383,
-      "a": 0.4672897196261682
-    },
-    "401893006": {
-      "h": 0.4,
-      "a": 0.6428571428571429
+      "h": 0.5126347708894878,
+      "a": 0.539820806371329
     },
     "401893008": {
-      "h": 0.504950495049505,
-      "a": 0.5412844036697247
+      "h": 0.5063721325403568,
+      "a": 0.5491388044579535
     },
     "401893009": {
       "h": 0.6644295302013423,
       "a": 0.3787878787878788
     },
     "401893010": {
-      "h": 0.3787878787878788,
-      "a": 0.6644295302013423
+      "h": 0.6136363636363636,
+      "a": 0.4385977438240754
     },
     "401893011": {
-      "h": 0.40816326530612246,
-      "a": 0.6363636363636364
+      "h": 0.5043377674956623,
+      "a": 0.5461584276354973
     }
   },
-  "updated_at": "2026-12-27T22:44:59Z"
+  "updated_at": "2026-12-28T02:37:19Z"
 }
