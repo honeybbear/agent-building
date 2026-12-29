@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T21:18:40Z",
+  "fetched_at": "2026-12-29T03:52:19Z",
   "source": "ESPN public API (site.api.espn.com + sports.core.api.espn.com) - free, no key",
   "leagues": {
     "nfl": {
@@ -1263,7 +1263,7 @@
           "name": "New York Giants at Detroit Lions",
           "short_name": "NYG @ DET",
           "date": "2026-12-29T01:15Z",
-          "status": "upcoming",
+          "status": "live",
           "three_way": false,
           "home": {
             "abbr": "DET",
@@ -1276,39 +1276,85 @@
           "books": [
             {
               "provider": "Draft Kings",
-              "details": "DET -7",
+              "details": "DET -7.5",
               "home": {
-                "ml": "-322",
-                "spread_odds": "-113",
+                "ml": "-361",
+                "spread_odds": "-105",
                 "open": {
                   "ml": "-245",
                   "spread_odds": "-110",
                   "point_spread": "-5.5"
                 },
                 "current": {
-                  "ml": "-322",
-                  "spread_odds": "-113",
-                  "point_spread": "-7"
+                  "ml": "-361",
+                  "spread_odds": "-105",
+                  "point_spread": "-7.5"
+                },
+                "close": {
+                  "ml": "-361",
+                  "spread_odds": "-105",
+                  "point_spread": "-7.5"
                 }
               },
               "away": {
-                "ml": "+260",
-                "spread_odds": "-106",
+                "ml": "+289",
+                "spread_odds": "-114",
                 "open": {
                   "ml": "+200",
                   "spread_odds": "-110",
                   "point_spread": "+5.5"
                 },
                 "current": {
-                  "ml": "+260",
-                  "spread_odds": "-106",
-                  "point_spread": "+7"
+                  "ml": "+289",
+                  "spread_odds": "-114",
+                  "point_spread": "+7.5"
+                },
+                "close": {
+                  "ml": "+289",
+                  "spread_odds": "-114",
+                  "point_spread": "+7.5"
                 }
               },
-              "spread": -7.0,
+              "spread": -7.5,
               "total": 50.5,
-              "over_odds": "-111",
+              "over_odds": "-112",
               "under_odds": "-108"
+            },
+            {
+              "provider": "Draft Kings - Live Odds",
+              "details": "DET -6.5",
+              "home": {
+                "ml": "-594",
+                "spread_odds": "-114",
+                "open": {
+                  "ml": "-383",
+                  "spread_odds": "-107",
+                  "point_spread": "-7.5"
+                },
+                "current": {
+                  "ml": "-594",
+                  "spread_odds": "-114",
+                  "point_spread": "-6.5"
+                }
+              },
+              "away": {
+                "ml": "+386",
+                "spread_odds": "-116",
+                "open": {
+                  "ml": "+269",
+                  "spread_odds": "-123",
+                  "point_spread": "+7.5"
+                },
+                "current": {
+                  "ml": "+386",
+                  "spread_odds": "-116",
+                  "point_spread": "+6.5"
+                }
+              },
+              "spread": -6.5,
+              "total": 31.5,
+              "over_odds": "+108",
+              "under_odds": "-143"
             }
           ]
         }
@@ -1325,7 +1371,7 @@
           "name": "New Orleans Pelicans at Toronto Raptors",
           "short_name": "NO @ TOR",
           "date": "2026-12-29T00:30Z",
-          "status": "upcoming",
+          "status": "final",
           "three_way": false,
           "home": {
             "abbr": "TOR",
@@ -1340,37 +1386,47 @@
               "provider": "Draft Kings",
               "details": "TOR -4.5",
               "home": {
-                "ml": "-173",
-                "spread_odds": "-103",
+                "ml": "-179",
+                "spread_odds": "-114",
                 "open": {
                   "ml": "-236",
                   "spread_odds": "-118",
                   "point_spread": "-5.5"
                 },
                 "current": {
-                  "ml": "-173",
-                  "spread_odds": "-103",
+                  "ml": "-179",
+                  "spread_odds": "-114",
+                  "point_spread": "-4.5"
+                },
+                "close": {
+                  "ml": "-179",
+                  "spread_odds": "-114",
                   "point_spread": "-4.5"
                 }
               },
               "away": {
-                "ml": "+145",
-                "spread_odds": "-117",
+                "ml": "+150",
+                "spread_odds": "-106",
                 "open": {
                   "ml": "+195",
                   "spread_odds": "-103",
                   "point_spread": "+5.5"
                 },
                 "current": {
-                  "ml": "+145",
-                  "spread_odds": "-117",
+                  "ml": "+150",
+                  "spread_odds": "-106",
+                  "point_spread": "+4.5"
+                },
+                "close": {
+                  "ml": "+150",
+                  "spread_odds": "-106",
                   "point_spread": "+4.5"
                 }
               },
               "spread": -4.5,
-              "total": 222.5,
-              "over_odds": "-113",
-              "under_odds": "-107"
+              "total": 223.5,
+              "over_odds": "-108",
+              "under_odds": "-112"
             }
           ]
         },
@@ -1381,7 +1437,7 @@
           "name": "Cleveland Cavaliers at Boston Celtics",
           "short_name": "CLE @ BOS",
           "date": "2026-12-29T01:00Z",
-          "status": "upcoming",
+          "status": "final",
           "three_way": false,
           "home": {
             "abbr": "BOS",
@@ -1396,37 +1452,79 @@
               "provider": "Draft Kings",
               "details": "BOS -10.5",
               "home": {
-                "ml": "-405",
-                "spread_odds": "-104",
+                "ml": "-394",
+                "spread_odds": "-106",
                 "open": {
                   "ml": "-416",
                   "spread_odds": "-110",
                   "point_spread": "-10.5"
                 },
                 "current": {
-                  "ml": "-405",
-                  "spread_odds": "-104",
+                  "ml": "-394",
+                  "spread_odds": "-106",
+                  "point_spread": "-10.5"
+                },
+                "close": {
+                  "ml": "-394",
+                  "spread_odds": "-106",
                   "point_spread": "-10.5"
                 }
               },
               "away": {
-                "ml": "+319",
-                "spread_odds": "-116",
+                "ml": "+311",
+                "spread_odds": "-114",
                 "open": {
                   "ml": "+326",
                   "spread_odds": "-110",
                   "point_spread": "+10.5"
                 },
                 "current": {
-                  "ml": "+319",
-                  "spread_odds": "-116",
+                  "ml": "+311",
+                  "spread_odds": "-114",
+                  "point_spread": "+10.5"
+                },
+                "close": {
+                  "ml": "+311",
+                  "spread_odds": "-114",
                   "point_spread": "+10.5"
                 }
               },
               "spread": -10.5,
               "total": 221.5,
-              "over_odds": "-115",
-              "under_odds": "-105"
+              "over_odds": "-120",
+              "under_odds": "-101"
+            },
+            {
+              "provider": "Draft Kings - Live Odds",
+              "details": "BOS -12.5",
+              "home": {
+                "spread_odds": "-112",
+                "open": {
+                  "ml": "-389",
+                  "spread_odds": "-115",
+                  "point_spread": "-9.5"
+                },
+                "current": {
+                  "spread_odds": "-112",
+                  "point_spread": "-12.5"
+                }
+              },
+              "away": {
+                "spread_odds": "-115",
+                "open": {
+                  "ml": "+283",
+                  "spread_odds": "-113",
+                  "point_spread": "+9.5"
+                },
+                "current": {
+                  "spread_odds": "-115",
+                  "point_spread": "+12.5"
+                }
+              },
+              "spread": -12.5,
+              "total": 257.5,
+              "over_odds": "+104",
+              "under_odds": "-134"
             }
           ]
         },
@@ -1437,7 +1535,7 @@
           "name": "Golden State Warriors at Phoenix Suns",
           "short_name": "GS @ PHX",
           "date": "2026-12-29T02:00Z",
-          "status": "upcoming",
+          "status": "live",
           "three_way": false,
           "home": {
             "abbr": "PHX",
@@ -1450,38 +1548,84 @@
           "books": [
             {
               "provider": "Draft Kings",
-              "details": "PHX -9.5",
+              "details": "PHX -8.5",
               "home": {
-                "ml": "-372",
-                "spread_odds": "-107",
+                "ml": "-326",
+                "spread_odds": "-112",
                 "open": {
                   "ml": "-365",
                   "spread_odds": "-110",
                   "point_spread": "-8.5"
                 },
                 "current": {
-                  "ml": "-372",
-                  "spread_odds": "-107",
-                  "point_spread": "-9.5"
+                  "ml": "-326",
+                  "spread_odds": "-112",
+                  "point_spread": "-8.5"
+                },
+                "close": {
+                  "ml": "-326",
+                  "spread_odds": "-112",
+                  "point_spread": "-8.5"
                 }
               },
               "away": {
-                "ml": "+296",
-                "spread_odds": "-113",
+                "ml": "+263",
+                "spread_odds": "-108",
                 "open": {
                   "ml": "+291",
                   "spread_odds": "-110",
                   "point_spread": "+8.5"
                 },
                 "current": {
-                  "ml": "+296",
-                  "spread_odds": "-113",
-                  "point_spread": "+9.5"
+                  "ml": "+263",
+                  "spread_odds": "-108",
+                  "point_spread": "+8.5"
+                },
+                "close": {
+                  "ml": "+263",
+                  "spread_odds": "-108",
+                  "point_spread": "+8.5"
                 }
               },
-              "spread": -9.5,
+              "spread": -8.5,
               "total": 219.5,
-              "over_odds": "-109",
+              "over_odds": "-112",
+              "under_odds": "-108"
+            },
+            {
+              "provider": "Draft Kings - Live Odds",
+              "details": "PHX -19.5",
+              "home": {
+                "ml": "-10000",
+                "spread_odds": "-117",
+                "open": {
+                  "ml": "-363",
+                  "spread_odds": "-115",
+                  "point_spread": "-8.5"
+                },
+                "current": {
+                  "ml": "-10000",
+                  "spread_odds": "-117",
+                  "point_spread": "-19.5"
+                }
+              },
+              "away": {
+                "ml": "+3200",
+                "spread_odds": "-111",
+                "open": {
+                  "ml": "+266",
+                  "spread_odds": "-113",
+                  "point_spread": "+8.5"
+                },
+                "current": {
+                  "ml": "+3200",
+                  "spread_odds": "-111",
+                  "point_spread": "+19.5"
+                }
+              },
+              "spread": -19.5,
+              "total": 224.5,
+              "over_odds": "-118",
               "under_odds": "-110"
             }
           ]
@@ -1493,7 +1637,7 @@
           "name": "Minnesota Timberwolves at Denver Nuggets",
           "short_name": "MIN @ DEN",
           "date": "2026-12-29T03:30Z",
-          "status": "upcoming",
+          "status": "live",
           "three_way": false,
           "home": {
             "abbr": "DEN",
@@ -1506,39 +1650,85 @@
           "books": [
             {
               "provider": "Draft Kings",
-              "details": "DEN -5.5",
+              "details": "DEN -6.5",
               "home": {
-                "ml": "-228",
-                "spread_odds": "-114",
+                "ml": "-250",
+                "spread_odds": "-113",
                 "open": {
                   "ml": "-203",
                   "spread_odds": "-110",
                   "point_spread": "-5.5"
                 },
                 "current": {
-                  "ml": "-228",
-                  "spread_odds": "-114",
-                  "point_spread": "-5.5"
+                  "ml": "-250",
+                  "spread_odds": "-113",
+                  "point_spread": "-6.5"
+                },
+                "close": {
+                  "ml": "-250",
+                  "spread_odds": "-113",
+                  "point_spread": "-6.5"
                 }
               },
               "away": {
-                "ml": "+189",
-                "spread_odds": "-106",
+                "ml": "+206",
+                "spread_odds": "-107",
                 "open": {
                   "ml": "+169",
                   "spread_odds": "-110",
                   "point_spread": "+5.5"
                 },
                 "current": {
-                  "ml": "+189",
-                  "spread_odds": "-106",
-                  "point_spread": "+5.5"
+                  "ml": "+206",
+                  "spread_odds": "-107",
+                  "point_spread": "+6.5"
+                },
+                "close": {
+                  "ml": "+206",
+                  "spread_odds": "-107",
+                  "point_spread": "+6.5"
                 }
               },
-              "spread": -5.5,
-              "total": 230.5,
-              "over_odds": "-105",
-              "under_odds": "-115"
+              "spread": -6.5,
+              "total": 229.5,
+              "over_odds": "-110",
+              "under_odds": "-110"
+            },
+            {
+              "provider": "Draft Kings - Live Odds",
+              "details": "DEN -6.5",
+              "home": {
+                "ml": "-247",
+                "spread_odds": "-107",
+                "open": {
+                  "ml": "-256",
+                  "spread_odds": "-117",
+                  "point_spread": "-6.5"
+                },
+                "current": {
+                  "ml": "-247",
+                  "spread_odds": "-107",
+                  "point_spread": "-6.5"
+                }
+              },
+              "away": {
+                "ml": "+186",
+                "spread_odds": "-121",
+                "open": {
+                  "ml": "+193",
+                  "spread_odds": "-110",
+                  "point_spread": "+6.5"
+                },
+                "current": {
+                  "ml": "+186",
+                  "spread_odds": "-121",
+                  "point_spread": "+6.5"
+                }
+              },
+              "spread": -6.5,
+              "total": 228.5,
+              "over_odds": "-117",
+              "under_odds": "-111"
             }
           ]
         }
@@ -1865,7 +2055,7 @@
           "name": "Vegas Golden Knights at Minnesota Wild",
           "short_name": "VGK @ MIN",
           "date": "2026-12-28T19:00Z",
-          "status": "live",
+          "status": "final",
           "three_way": false,
           "home": {
             "abbr": "MIN",
@@ -1921,42 +2111,6 @@
               "total": 6.5,
               "over_odds": "+105",
               "under_odds": "-125"
-            },
-            {
-              "provider": "Draft Kings - Live Odds",
-              "details": "MIN -620",
-              "home": {
-                "ml": "-620",
-                "spread_odds": "-110",
-                "open": {
-                  "ml": "-160",
-                  "spread_odds": "+154",
-                  "point_spread": "-1.5"
-                },
-                "current": {
-                  "ml": "-620",
-                  "spread_odds": "-110",
-                  "point_spread": "-1.5"
-                }
-              },
-              "away": {
-                "ml": "+400",
-                "spread_odds": "-120",
-                "open": {
-                  "ml": "+124",
-                  "spread_odds": "-200",
-                  "point_spread": "+1.5"
-                },
-                "current": {
-                  "ml": "+400",
-                  "spread_odds": "-120",
-                  "point_spread": "+1.5"
-                }
-              },
-              "spread": -1.5,
-              "total": 6.5,
-              "over_odds": "-215",
-              "under_odds": "+165"
             }
           ]
         },
@@ -1967,7 +2121,7 @@
           "name": "Detroit Red Wings at Buffalo Sabres",
           "short_name": "DET @ BUF",
           "date": "2026-12-29T00:00Z",
-          "status": "upcoming",
+          "status": "final",
           "three_way": false,
           "home": {
             "abbr": "BUF",
@@ -1980,39 +2134,49 @@
           "books": [
             {
               "provider": "Draft Kings",
-              "details": "BUF -130",
+              "details": "BUF -125",
               "home": {
-                "ml": "-130",
-                "spread_odds": "+180",
+                "ml": "-125",
+                "spread_odds": "+195",
                 "open": {
                   "ml": "-148",
                   "spread_odds": "+160",
                   "point_spread": "-1.5"
                 },
                 "current": {
-                  "ml": "-130",
-                  "spread_odds": "+180",
+                  "ml": "-125",
+                  "spread_odds": "+195",
+                  "point_spread": "-1.5"
+                },
+                "close": {
+                  "ml": "-125",
+                  "spread_odds": "+195",
                   "point_spread": "-1.5"
                 }
               },
               "away": {
-                "ml": "+110",
-                "spread_odds": "-218",
+                "ml": "+105",
+                "spread_odds": "-238",
                 "open": {
                   "ml": "+124",
                   "spread_odds": "-192",
                   "point_spread": "+1.5"
                 },
                 "current": {
-                  "ml": "+110",
-                  "spread_odds": "-218",
+                  "ml": "+105",
+                  "spread_odds": "-238",
+                  "point_spread": "+1.5"
+                },
+                "close": {
+                  "ml": "+105",
+                  "spread_odds": "-238",
                   "point_spread": "+1.5"
                 }
               },
               "spread": -1.5,
               "total": 6.5,
-              "over_odds": "+105",
-              "under_odds": "-125"
+              "over_odds": "+102",
+              "under_odds": "-122"
             }
           ]
         },
@@ -2023,7 +2187,7 @@
           "name": "Nashville Predators at Florida Panthers",
           "short_name": "NSH @ FLA",
           "date": "2026-12-29T00:00Z",
-          "status": "upcoming",
+          "status": "final",
           "three_way": false,
           "home": {
             "abbr": "FLA",
@@ -2036,9 +2200,9 @@
           "books": [
             {
               "provider": "Draft Kings",
-              "details": "FLA -175",
+              "details": "FLA -166",
               "home": {
-                "ml": "-175",
+                "ml": "-166",
                 "spread_odds": "+145",
                 "open": {
                   "ml": "-175",
@@ -2046,13 +2210,18 @@
                   "point_spread": "-1.5"
                 },
                 "current": {
-                  "ml": "-175",
+                  "ml": "-166",
+                  "spread_odds": "+145",
+                  "point_spread": "-1.5"
+                },
+                "close": {
+                  "ml": "-166",
                   "spread_odds": "+145",
                   "point_spread": "-1.5"
                 }
               },
               "away": {
-                "ml": "+145",
+                "ml": "+140",
                 "spread_odds": "-175",
                 "open": {
                   "ml": "+145",
@@ -2060,15 +2229,20 @@
                   "point_spread": "+1.5"
                 },
                 "current": {
-                  "ml": "+145",
+                  "ml": "+140",
+                  "spread_odds": "-175",
+                  "point_spread": "+1.5"
+                },
+                "close": {
+                  "ml": "+140",
                   "spread_odds": "-175",
                   "point_spread": "+1.5"
                 }
               },
               "spread": -1.5,
               "total": 6.5,
-              "over_odds": "-102",
-              "under_odds": "-118"
+              "over_odds": "-105",
+              "under_odds": "-115"
             }
           ]
         },
@@ -2079,7 +2253,7 @@
           "name": "Edmonton Oilers at Washington Capitals",
           "short_name": "EDM @ WSH",
           "date": "2026-12-29T00:00Z",
-          "status": "upcoming",
+          "status": "final",
           "three_way": false,
           "home": {
             "abbr": "WSH",
@@ -2105,6 +2279,11 @@
                   "ml": "-170",
                   "spread_odds": "+160",
                   "point_spread": "-1.5"
+                },
+                "close": {
+                  "ml": "-170",
+                  "spread_odds": "+160",
+                  "point_spread": "-1.5"
                 }
               },
               "away": {
@@ -2116,6 +2295,11 @@
                   "point_spread": "+1.5"
                 },
                 "current": {
+                  "ml": "+142",
+                  "spread_odds": "-192",
+                  "point_spread": "+1.5"
+                },
+                "close": {
                   "ml": "+142",
                   "spread_odds": "-192",
                   "point_spread": "+1.5"
@@ -2135,7 +2319,7 @@
           "name": "Tampa Bay Lightning at Carolina Hurricanes",
           "short_name": "TB @ CAR",
           "date": "2026-12-29T00:00Z",
-          "status": "upcoming",
+          "status": "final",
           "three_way": false,
           "home": {
             "abbr": "CAR",
@@ -2148,39 +2332,49 @@
           "books": [
             {
               "provider": "Draft Kings",
-              "details": "CAR -238",
+              "details": "CAR -250",
               "home": {
-                "ml": "-238",
-                "spread_odds": "+110",
+                "ml": "-250",
+                "spread_odds": "+105",
                 "open": {
                   "ml": "-170",
                   "spread_odds": "+145",
                   "point_spread": "-1.5"
                 },
                 "current": {
-                  "ml": "-238",
-                  "spread_odds": "+110",
+                  "ml": "-250",
+                  "spread_odds": "+105",
+                  "point_spread": "-1.5"
+                },
+                "close": {
+                  "ml": "-250",
+                  "spread_odds": "+105",
                   "point_spread": "-1.5"
                 }
               },
               "away": {
-                "ml": "+195",
-                "spread_odds": "-130",
+                "ml": "+205",
+                "spread_odds": "-125",
                 "open": {
                   "ml": "+142",
                   "spread_odds": "-175",
                   "point_spread": "+1.5"
                 },
                 "current": {
-                  "ml": "+195",
-                  "spread_odds": "-130",
+                  "ml": "+205",
+                  "spread_odds": "-125",
+                  "point_spread": "+1.5"
+                },
+                "close": {
+                  "ml": "+205",
+                  "spread_odds": "-125",
                   "point_spread": "+1.5"
                 }
               },
               "spread": -1.5,
-              "total": 5.5,
-              "over_odds": "-130",
-              "under_odds": "+110"
+              "total": 6.5,
+              "over_odds": "+114",
+              "under_odds": "-135"
             }
           ]
         },
@@ -2191,7 +2385,7 @@
           "name": "San Jose Sharks at Winnipeg Jets",
           "short_name": "SJ @ WPG",
           "date": "2026-12-29T01:00Z",
-          "status": "upcoming",
+          "status": "final",
           "three_way": false,
           "home": {
             "abbr": "WPG",
@@ -2217,6 +2411,11 @@
                   "ml": "-142",
                   "spread_odds": "+170",
                   "point_spread": "-1.5"
+                },
+                "close": {
+                  "ml": "-142",
+                  "spread_odds": "+170",
+                  "point_spread": "-1.5"
                 }
               },
               "away": {
@@ -2228,6 +2427,11 @@
                   "point_spread": "+1.5"
                 },
                 "current": {
+                  "ml": "+120",
+                  "spread_odds": "-205",
+                  "point_spread": "+1.5"
+                },
+                "close": {
                   "ml": "+120",
                   "spread_odds": "-205",
                   "point_spread": "+1.5"
@@ -2247,7 +2451,7 @@
           "name": "Los Angeles Kings at Vancouver Canucks",
           "short_name": "LA @ VAN",
           "date": "2026-12-29T02:30Z",
-          "status": "upcoming",
+          "status": "live",
           "three_way": false,
           "home": {
             "abbr": "VAN",
@@ -2273,6 +2477,11 @@
                   "ml": "+195",
                   "spread_odds": "-130",
                   "point_spread": "+1.5"
+                },
+                "close": {
+                  "ml": "+195",
+                  "spread_odds": "-130",
+                  "point_spread": "+1.5"
                 }
               },
               "away": {
@@ -2287,12 +2496,53 @@
                   "ml": "-238",
                   "spread_odds": "+110",
                   "point_spread": "-1.5"
+                },
+                "close": {
+                  "ml": "-238",
+                  "spread_odds": "+110",
+                  "point_spread": "-1.5"
                 }
               },
               "spread": 1.5,
               "total": 6.5,
-              "over_odds": "+102",
-              "under_odds": "-122"
+              "over_odds": "+110",
+              "under_odds": "-130"
+            },
+            {
+              "provider": "Draft Kings - Live Odds",
+              "details": "VAN -125",
+              "home": {
+                "ml": "-125",
+                "spread_odds": "+210",
+                "open": {
+                  "ml": "+190",
+                  "spread_odds": "-135",
+                  "point_spread": "+1.5"
+                },
+                "current": {
+                  "ml": "-125",
+                  "spread_odds": "+210",
+                  "point_spread": "-1.5"
+                }
+              },
+              "away": {
+                "ml": "-105",
+                "spread_odds": "-280",
+                "open": {
+                  "ml": "-250",
+                  "spread_odds": "+105",
+                  "point_spread": "-1.5"
+                },
+                "current": {
+                  "ml": "-105",
+                  "spread_odds": "-280",
+                  "point_spread": "+1.5"
+                }
+              },
+              "spread": -1.5,
+              "total": 7.5,
+              "over_odds": "+110",
+              "under_odds": "-140"
             }
           ]
         }
@@ -2324,7 +2574,7 @@
               "provider": "DraftKings",
               "details": "LEE -115",
               "home": {
-                "ml": "+330",
+                "ml": "+340",
                 "spread_odds": "-110",
                 "open": {
                   "ml": "+370",
@@ -2332,7 +2582,7 @@
                   "point_spread": "+0.5"
                 },
                 "current": {
-                  "ml": "+330",
+                  "ml": "+340",
                   "spread_odds": "-110",
                   "point_spread": "+0.5"
                 }
