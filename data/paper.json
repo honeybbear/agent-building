@@ -74,42 +74,6 @@
       "book": "DraftKings",
       "fair_prob": 0.5473,
       "edge": 0.0473
-    },
-    {
-      "id": "401910209:away:20261229T035235Z",
-      "placed_at": "2026-12-29T03:52:19Z",
-      "event_id": "401910209",
-      "league": "nba",
-      "league_label": "NBA",
-      "matchup": "GS @ PHX",
-      "market": "moneyline",
-      "side": "away",
-      "side_abbr": "GS",
-      "line": null,
-      "odds_american": "+3200",
-      "odds_decimal": 33.0,
-      "stake": 12.96,
-      "book": "Draft Kings - Live Odds",
-      "fair_prob": 0.1484,
-      "edge": 0.1181
-    },
-    {
-      "id": "401893018:home:20261229T035235Z",
-      "placed_at": "2026-12-29T03:52:19Z",
-      "event_id": "401893018",
-      "league": "nhl",
-      "league_label": "NHL",
-      "matchup": "LA @ VAN",
-      "market": "moneyline",
-      "side": "home",
-      "side_abbr": "VAN",
-      "line": null,
-      "odds_american": "+195",
-      "odds_decimal": 2.95,
-      "stake": 12.7,
-      "book": "Draft Kings",
-      "fair_prob": 0.4238,
-      "edge": 0.0848
     }
   ],
   "settled": [
@@ -7000,6 +6964,48 @@
       "graded_at": "2026-12-29T03:52:34Z",
       "final_score": "VGK 3 @ MIN 4",
       "profit": -13.22
+    },
+    {
+      "id": "401910209:away:20261229T035235Z",
+      "placed_at": "2026-12-29T03:52:19Z",
+      "event_id": "401910209",
+      "league": "nba",
+      "league_label": "NBA",
+      "matchup": "GS @ PHX",
+      "market": "moneyline",
+      "side": "away",
+      "side_abbr": "GS",
+      "line": null,
+      "odds_american": "+3200",
+      "odds_decimal": 33.0,
+      "stake": 12.96,
+      "book": "Draft Kings - Live Odds",
+      "fair_prob": 0.1484,
+      "edge": 0.1181,
+      "graded_at": "2026-12-29T11:56:38Z",
+      "final_score": "GS 107 @ PHX 110",
+      "profit": -12.96
+    },
+    {
+      "id": "401893018:home:20261229T035235Z",
+      "placed_at": "2026-12-29T03:52:19Z",
+      "event_id": "401893018",
+      "league": "nhl",
+      "league_label": "NHL",
+      "matchup": "LA @ VAN",
+      "market": "moneyline",
+      "side": "home",
+      "side_abbr": "VAN",
+      "line": null,
+      "odds_american": "+195",
+      "odds_decimal": 2.95,
+      "stake": 12.7,
+      "book": "Draft Kings",
+      "fair_prob": 0.4238,
+      "edge": 0.0848,
+      "graded_at": "2026-12-29T11:56:38Z",
+      "final_score": "LA 3 @ VAN 2",
+      "profit": -12.7
     }
   ],
   "equity": [
@@ -8298,37 +8304,25 @@
     {
       "t": "2026-12-29T03:52:35Z",
       "bankroll": 622.25
+    },
+    {
+      "t": "2026-12-29T11:56:39Z",
+      "bankroll": 622.25
     }
   ],
   "consensus": {
-    "401873155": {
-      "h": 0.8194940206417574,
-      "a": 0.23141536280639394
-    },
-    "401910209": {
-      "h": 0.8776786129317158,
-      "a": 0.15289256198347106
-    },
-    "401910210": {
-      "h": 0.7130506381226842,
-      "a": 0.33822386763563234
-    },
-    "401893018": {
-      "h": 0.4472693032015066,
-      "a": 0.6081685668927695
-    },
     "401879190": {
-      "h": 0.22727272727272727,
-      "a": 0.5348837209302325
+      "h": 0.2127659574468085,
+      "a": 0.5555555555555556
     },
     "401879186": {
-      "h": 0.3448275862068966,
-      "a": 0.40816326530612246
+      "h": 0.31746031746031744,
+      "a": 0.4444444444444444
     },
     "401879192": {
-      "h": 0.2,
-      "a": 0.6153846153846154
+      "h": 0.19047619047619047,
+      "a": 0.6226415094339622
     }
   },
-  "updated_at": "2026-12-29T03:52:35Z"
+  "updated_at": "2026-12-29T11:56:39Z"
 }
