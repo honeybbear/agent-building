@@ -1,7 +1,7 @@
 {
   "bankroll_start": 1000.0,
   "fake": true,
-  "bankroll": 527.36,
+  "bankroll": 548.67,
   "open": [
     {
       "id": "401898717:away:20261009T041003Z",
@@ -74,96 +74,6 @@
       "book": "DraftKings",
       "fair_prob": 0.5473,
       "edge": 0.0473
-    },
-    {
-      "id": "401910222:home:20261231T025312Z",
-      "placed_at": "2026-12-31T02:52:55Z",
-      "event_id": "401910222",
-      "league": "nba",
-      "league_label": "NBA",
-      "matchup": "BOS @ CHI",
-      "market": "moneyline",
-      "side": "home",
-      "side_abbr": "CHI",
-      "line": null,
-      "odds_american": "+1280",
-      "odds_decimal": 13.8,
-      "stake": 11.67,
-      "book": "Draft Kings - Live Odds",
-      "fair_prob": 0.1233,
-      "edge": 0.0508
-    },
-    {
-      "id": "401910223:away:20261231T025312Z",
-      "placed_at": "2026-12-31T02:52:55Z",
-      "event_id": "401910223",
-      "league": "nba",
-      "league_label": "NBA",
-      "matchup": "PHI @ PHX",
-      "market": "moneyline",
-      "side": "away",
-      "side_abbr": "PHI",
-      "line": null,
-      "odds_american": "+140",
-      "odds_decimal": 2.4,
-      "stake": 11.44,
-      "book": "Draft Kings",
-      "fair_prob": 0.4752,
-      "edge": 0.0585
-    },
-    {
-      "id": "401910224:home:20261231T025312Z",
-      "placed_at": "2026-12-31T02:52:55Z",
-      "event_id": "401910224",
-      "league": "nba",
-      "league_label": "NBA",
-      "matchup": "NY @ UTAH",
-      "market": "moneyline",
-      "side": "home",
-      "side_abbr": "UTAH",
-      "line": null,
-      "odds_american": "+710",
-      "odds_decimal": 8.1,
-      "stake": 11.21,
-      "book": "Draft Kings - Live Odds",
-      "fair_prob": 0.2221,
-      "edge": 0.0986
-    },
-    {
-      "id": "401893032:home:20261231T025312Z",
-      "placed_at": "2026-12-31T02:52:55Z",
-      "event_id": "401893032",
-      "league": "nhl",
-      "league_label": "NHL",
-      "matchup": "EDM @ BOS",
-      "market": "moneyline",
-      "side": "home",
-      "side_abbr": "BOS",
-      "line": null,
-      "odds_american": "+310",
-      "odds_decimal": 4.1,
-      "stake": 10.98,
-      "book": "Draft Kings - Live Odds",
-      "fair_prob": 0.3323,
-      "edge": 0.0884
-    },
-    {
-      "id": "401893033:home:20261231T025312Z",
-      "placed_at": "2026-12-31T02:52:55Z",
-      "event_id": "401893033",
-      "league": "nhl",
-      "league_label": "NHL",
-      "matchup": "SEA @ VAN",
-      "market": "moneyline",
-      "side": "home",
-      "side_abbr": "VAN",
-      "line": null,
-      "odds_american": "-102",
-      "odds_decimal": 1.9804,
-      "stake": 10.76,
-      "book": "Draft Kings",
-      "fair_prob": 0.5451,
-      "edge": 0.0401
     }
   ],
   "settled": [
@@ -7264,6 +7174,111 @@
       "graded_at": "2026-12-30T08:13:08Z",
       "final_score": "CAR 7 @ PIT 4",
       "profit": -10.8
+    },
+    {
+      "id": "401910222:home:20261231T025312Z",
+      "placed_at": "2026-12-31T02:52:55Z",
+      "event_id": "401910222",
+      "league": "nba",
+      "league_label": "NBA",
+      "matchup": "BOS @ CHI",
+      "market": "moneyline",
+      "side": "home",
+      "side_abbr": "CHI",
+      "line": null,
+      "odds_american": "+1280",
+      "odds_decimal": 13.8,
+      "stake": 11.67,
+      "book": "Draft Kings - Live Odds",
+      "fair_prob": 0.1233,
+      "edge": 0.0508,
+      "graded_at": "2026-12-31T10:04:37Z",
+      "final_score": "BOS 115 @ CHI 100",
+      "profit": -11.67
+    },
+    {
+      "id": "401910223:away:20261231T025312Z",
+      "placed_at": "2026-12-31T02:52:55Z",
+      "event_id": "401910223",
+      "league": "nba",
+      "league_label": "NBA",
+      "matchup": "PHI @ PHX",
+      "market": "moneyline",
+      "side": "away",
+      "side_abbr": "PHI",
+      "line": null,
+      "odds_american": "+140",
+      "odds_decimal": 2.4,
+      "stake": 11.44,
+      "book": "Draft Kings",
+      "fair_prob": 0.4752,
+      "edge": 0.0585,
+      "graded_at": "2026-12-31T10:04:37Z",
+      "final_score": "PHI 117 @ PHX 123",
+      "profit": -11.44
+    },
+    {
+      "id": "401910224:home:20261231T025312Z",
+      "placed_at": "2026-12-31T02:52:55Z",
+      "event_id": "401910224",
+      "league": "nba",
+      "league_label": "NBA",
+      "matchup": "NY @ UTAH",
+      "market": "moneyline",
+      "side": "home",
+      "side_abbr": "UTAH",
+      "line": null,
+      "odds_american": "+710",
+      "odds_decimal": 8.1,
+      "stake": 11.21,
+      "book": "Draft Kings - Live Odds",
+      "fair_prob": 0.2221,
+      "edge": 0.0986,
+      "graded_at": "2026-12-31T10:04:37Z",
+      "final_score": "NY 115 @ UTAH 111",
+      "profit": -11.21
+    },
+    {
+      "id": "401893032:home:20261231T025312Z",
+      "placed_at": "2026-12-31T02:52:55Z",
+      "event_id": "401893032",
+      "league": "nhl",
+      "league_label": "NHL",
+      "matchup": "EDM @ BOS",
+      "market": "moneyline",
+      "side": "home",
+      "side_abbr": "BOS",
+      "line": null,
+      "odds_american": "+310",
+      "odds_decimal": 4.1,
+      "stake": 10.98,
+      "book": "Draft Kings - Live Odds",
+      "fair_prob": 0.3323,
+      "edge": 0.0884,
+      "graded_at": "2026-12-31T10:04:37Z",
+      "final_score": "EDM 4 @ BOS 1",
+      "profit": -10.98
+    },
+    {
+      "id": "401893033:home:20261231T025312Z",
+      "placed_at": "2026-12-31T02:52:55Z",
+      "event_id": "401893033",
+      "league": "nhl",
+      "league_label": "NHL",
+      "matchup": "SEA @ VAN",
+      "market": "moneyline",
+      "side": "home",
+      "side_abbr": "VAN",
+      "line": null,
+      "odds_american": "-102",
+      "odds_decimal": 1.9804,
+      "stake": 10.76,
+      "book": "Draft Kings",
+      "fair_prob": 0.5451,
+      "edge": 0.0401,
+      "graded_at": "2026-12-31T10:04:37Z",
+      "final_score": "SEA 1 @ VAN 3",
+      "profit": 10.55
     }
   ],
   "equity": [
@@ -8590,109 +8605,81 @@
     {
       "t": "2026-12-31T02:53:12Z",
       "bankroll": 527.36
+    },
+    {
+      "t": "2026-12-31T10:04:38Z",
+      "bankroll": 548.67
     }
   ],
   "consensus": {
     "401873156": {
-      "h": 0.8525073746312685,
-      "a": 0.18761726078799248
+      "h": 0.8533724340175953,
+      "a": 0.18691588785046728
     },
     "401873160": {
-      "h": 0.7566909975669099,
+      "h": 0.7560975609756098,
       "a": 0.2840909090909091
     },
     "401873158": {
-      "h": 0.24449877750611246,
-      "a": 0.7959183673469388
+      "h": 0.2403846153846154,
+      "a": 0.7995991983967936
     },
     "401873164": {
-      "h": 0.45454545454545453,
-      "a": 0.5867768595041323
+      "h": 0.45662100456621,
+      "a": 0.5850622406639004
     },
     "401873162": {
-      "h": 0.732620320855615,
-      "a": 0.3076923076923077
+      "h": 0.7319034852546917,
+      "a": 0.30864197530864196
     },
     "401873165": {
-      "h": 0.6108949416342413,
+      "h": 0.6124031007751938,
       "a": 0.4291845493562232
     },
     "401873166": {
-      "h": 0.46296296296296297,
-      "a": 0.5798319327731093
+      "h": 0.4672897196261682,
+      "a": 0.574468085106383
     },
     "401873161": {
-      "h": 0.09900990099009901,
+      "h": 0.1,
       "a": 0.9411764705882353
     },
     "401873163": {
-      "h": 0.373134328358209,
-      "a": 0.6677740863787376
+      "h": 0.37735849056603776,
+      "a": 0.6632996632996633
     },
     "401873159": {
       "h": 0.38022813688212925,
       "a": 0.6610169491525424
     },
     "401873167": {
-      "h": 0.3937007874015748,
-      "a": 0.6466431095406361
+      "h": 0.38022813688212925,
+      "a": 0.6610169491525424
     },
     "401873168": {
-      "h": 0.31645569620253167,
-      "a": 0.7245179063360881
+      "h": 0.3125,
+      "a": 0.7282608695652174
     },
     "401873169": {
       "h": 0.7005988023952096,
       "a": 0.3401360544217687
     },
     "401873170": {
-      "h": 0.9473684210526315,
+      "h": 0.9468085106382979,
       "a": 0.09345794392523364
     },
     "401873157": {
-      "h": 0.4444444444444444,
-      "a": 0.5967741935483871
+      "h": 0.45045045045045046,
+      "a": 0.5918367346938775
     },
     "401873171": {
-      "h": 0.635036496350365,
+      "h": 0.6336996336996337,
       "a": 0.4065040650406504
     },
-    "401910221": {
-      "h": 0.7435897435897436,
-      "a": 0.29673590504451036
-    },
-    "401910222": {
-      "h": 0.12797500332402606,
-      "a": 0.91005291005291
-    },
-    "401910223": {
-      "h": 0.5531186977816192,
-      "a": 0.5008644536652835
-    },
-    "401910224": {
-      "h": 0.23179642227261274,
-      "a": 0.8118378627360663
-    },
-    "401910225": {
-      "h": 0.352112676056338,
-      "a": 0.6894409937888198
-    },
-    "401893031": {
-      "h": 0.6281331324476099,
-      "a": 0.4230387992070235
-    },
-    "401893032": {
-      "h": 0.3492239467849224,
-      "a": 0.7016453104860111
-    },
-    "401893033": {
-      "h": 0.5739038189533239,
-      "a": 0.4789755351681957
-    },
-    "401893034": {
-      "h": 0.6078431372549019,
-      "a": 0.43478260869565216
+    "401879182": {
+      "h": 0.5454545454545454,
+      "a": 0.21739130434782608
     }
   },
-  "updated_at": "2026-12-31T02:53:12Z"
+  "updated_at": "2026-12-31T10:04:38Z"
 }
