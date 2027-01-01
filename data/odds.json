@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T03:53:38Z",
+  "fetched_at": "2027-01-01T12:04:24Z",
   "source": "ESPN public API (site.api.espn.com + sports.core.api.espn.com) - free, no key",
   "leagues": {
     "nfl": {
@@ -13,7 +13,7 @@
           "name": "Baltimore Ravens at Cincinnati Bengals",
           "short_name": "BAL @ CIN",
           "date": "2027-01-01T01:15Z",
-          "status": "live",
+          "status": "final",
           "three_way": false,
           "home": {
             "abbr": "CIN",
@@ -69,42 +69,6 @@
               "total": 52.5,
               "over_odds": "-109",
               "under_odds": "-110"
-            },
-            {
-              "provider": "DraftKings - Live Odds",
-              "details": "BAL -3.5",
-              "home": {
-                "ml": "+253",
-                "spread_odds": "-153",
-                "open": {
-                  "ml": "-810",
-                  "spread_odds": "-112",
-                  "point_spread": "-12.5"
-                },
-                "current": {
-                  "ml": "+253",
-                  "spread_odds": "-153",
-                  "point_spread": "+3.5"
-                }
-              },
-              "away": {
-                "ml": "-347",
-                "spread_odds": "+116",
-                "open": {
-                  "ml": "+490",
-                  "spread_odds": "-118",
-                  "point_spread": "+12.5"
-                },
-                "current": {
-                  "ml": "-347",
-                  "spread_odds": "+116",
-                  "point_spread": "-3.5"
-                }
-              },
-              "spread": 3.5,
-              "total": 62.5,
-              "over_odds": "-190",
-              "under_odds": "+142"
             }
           ]
         },
@@ -130,7 +94,7 @@
               "provider": "DraftKings",
               "details": "JAX -6.5",
               "home": {
-                "ml": "-315",
+                "ml": "-296",
                 "spread_odds": "-110",
                 "open": {
                   "ml": "-192",
@@ -138,13 +102,13 @@
                   "point_spread": "-3.5"
                 },
                 "current": {
-                  "ml": "-315",
+                  "ml": "-296",
                   "spread_odds": "-110",
                   "point_spread": "-6.5"
                 }
               },
               "away": {
-                "ml": "+255",
+                "ml": "+241",
                 "spread_odds": "-109",
                 "open": {
                   "ml": "+160",
@@ -152,7 +116,7 @@
                   "point_spread": "+3.5"
                 },
                 "current": {
-                  "ml": "+255",
+                  "ml": "+241",
                   "spread_odds": "-109",
                   "point_spread": "+6.5"
                 }
@@ -410,7 +374,7 @@
               "provider": "DraftKings",
               "details": "PIT -2.5",
               "home": {
-                "ml": "+123",
+                "ml": "+124",
                 "spread_odds": "-102",
                 "open": {
                   "ml": "+105",
@@ -418,7 +382,7 @@
                   "point_spread": "+1.5"
                 },
                 "current": {
-                  "ml": "+123",
+                  "ml": "+124",
                   "spread_odds": "-102",
                   "point_spread": "+2.5"
                 }
@@ -466,7 +430,7 @@
               "provider": "DraftKings",
               "details": "BUF -16.5",
               "home": {
-                "ml": "+930",
+                "ml": "+980",
                 "spread_odds": "-114",
                 "open": {
                   "ml": "+280",
@@ -474,13 +438,13 @@
                   "point_spread": "+7.5"
                 },
                 "current": {
-                  "ml": "+930",
+                  "ml": "+980",
                   "spread_odds": "-114",
                   "point_spread": "+16.5"
                 }
               },
               "away": {
-                "ml": "-1660",
+                "ml": "-1840",
                 "spread_odds": "-105",
                 "open": {
                   "ml": "-355",
@@ -488,7 +452,7 @@
                   "point_spread": "-7.5"
                 },
                 "current": {
-                  "ml": "-1660",
+                  "ml": "-1840",
                   "spread_odds": "-105",
                   "point_spread": "-16.5"
                 }
@@ -578,7 +542,7 @@
               "provider": "DraftKings",
               "details": "LAR -3.5",
               "home": {
-                "ml": "+162",
+                "ml": "+166",
                 "spread_odds": "-103",
                 "open": {
                   "ml": "+154",
@@ -586,13 +550,13 @@
                   "point_spread": "+3.5"
                 },
                 "current": {
-                  "ml": "+162",
+                  "ml": "+166",
                   "spread_odds": "-103",
                   "point_spread": "+3.5"
                 }
               },
               "away": {
-                "ml": "-193",
+                "ml": "-199",
                 "spread_odds": "-117",
                 "open": {
                   "ml": "-185",
@@ -600,7 +564,7 @@
                   "point_spread": "-3.5"
                 },
                 "current": {
-                  "ml": "-193",
+                  "ml": "-199",
                   "spread_odds": "-117",
                   "point_spread": "-3.5"
                 }
@@ -648,7 +612,7 @@
                 }
               },
               "away": {
-                "ml": "-190",
+                "ml": "-189",
                 "spread_odds": "-111",
                 "open": {
                   "ml": "-245",
@@ -656,7 +620,7 @@
                   "point_spread": "-5.5"
                 },
                 "current": {
-                  "ml": "-190",
+                  "ml": "-189",
                   "spread_odds": "-111",
                   "point_spread": "-3.5"
                 }
@@ -690,7 +654,7 @@
               "provider": "DraftKings",
               "details": "LV -4.5",
               "home": {
-                "ml": "+198",
+                "ml": "+192",
                 "spread_odds": "-105",
                 "open": {
                   "ml": "+105",
@@ -698,13 +662,13 @@
                   "point_spread": "+1.5"
                 },
                 "current": {
-                  "ml": "+198",
+                  "ml": "+192",
                   "spread_odds": "-105",
                   "point_spread": "+4.5"
                 }
               },
               "away": {
-                "ml": "-240",
+                "ml": "-231",
                 "spread_odds": "-114",
                 "open": {
                   "ml": "-125",
@@ -712,7 +676,7 @@
                   "point_spread": "-1.5"
                 },
                 "current": {
-                  "ml": "-240",
+                  "ml": "-231",
                   "spread_odds": "-114",
                   "point_spread": "-4.5"
                 }
@@ -760,7 +724,7 @@
                 }
               },
               "away": {
-                "ml": "+193",
+                "ml": "+194",
                 "spread_odds": "-111",
                 "open": {
                   "ml": "+105",
@@ -768,7 +732,7 @@
                   "point_spread": "+1.5"
                 },
                 "current": {
-                  "ml": "+193",
+                  "ml": "+194",
                   "spread_odds": "-111",
                   "point_spread": "+6"
                 }
@@ -802,7 +766,7 @@
               "provider": "DraftKings",
               "details": "SF -15.5",
               "home": {
-                "ml": "-1240",
+                "ml": "-1340",
                 "spread_odds": "-112",
                 "open": {
                   "ml": "-125",
@@ -810,13 +774,13 @@
                   "point_spread": "-1.5"
                 },
                 "current": {
-                  "ml": "-1240",
+                  "ml": "-1340",
                   "spread_odds": "-112",
                   "point_spread": "-15.5"
                 }
               },
               "away": {
-                "ml": "+770",
+                "ml": "+810",
                 "spread_odds": "-107",
                 "open": {
                   "ml": "+105",
@@ -824,7 +788,7 @@
                   "point_spread": "+1.5"
                 },
                 "current": {
-                  "ml": "+770",
+                  "ml": "+810",
                   "spread_odds": "-107",
                   "point_spread": "+15.5"
                 }
@@ -1489,7 +1453,7 @@
           "name": "New York Knicks at Phoenix Suns",
           "short_name": "NY @ PHX",
           "date": "2027-01-01T02:00Z",
-          "status": "live",
+          "status": "final",
           "three_way": false,
           "home": {
             "abbr": "PHX",
@@ -1545,42 +1509,6 @@
               "total": 215.5,
               "over_odds": "-105",
               "under_odds": "-115"
-            },
-            {
-              "provider": "DraftKings - Live Odds",
-              "details": "PHX -8.5",
-              "home": {
-                "ml": "-518",
-                "spread_odds": "-119",
-                "open": {
-                  "ml": "+108",
-                  "spread_odds": "-117",
-                  "point_spread": "+2.5"
-                },
-                "current": {
-                  "ml": "-518",
-                  "spread_odds": "-119",
-                  "point_spread": "-8.5"
-                }
-              },
-              "away": {
-                "ml": "+366",
-                "spread_odds": "-109",
-                "open": {
-                  "ml": "-140",
-                  "spread_odds": "-111",
-                  "point_spread": "-2.5"
-                },
-                "current": {
-                  "ml": "+366",
-                  "spread_odds": "-109",
-                  "point_spread": "+8.5"
-                }
-              },
-              "spread": -8.5,
-              "total": 230.5,
-              "over_odds": "-115",
-              "under_odds": "-112"
             }
           ]
         }
@@ -2369,7 +2297,7 @@
           "name": "New York Rangers at Dallas Stars",
           "short_name": "NYR @ DAL",
           "date": "2027-01-01T02:00Z",
-          "status": "live",
+          "status": "final",
           "three_way": false,
           "home": {
             "abbr": "DAL",
@@ -2457,7 +2385,7 @@
               "details": "LEE -120",
               "home": {
                 "ml": "-120",
-                "spread_odds": "-135",
+                "spread_odds": "-130",
                 "open": {
                   "ml": "-115",
                   "spread_odds": "-125",
@@ -2465,7 +2393,7 @@
                 },
                 "current": {
                   "ml": "-120",
-                  "spread_odds": "-135",
+                  "spread_odds": "-130",
                   "point_spread": "-0.5"
                 }
               },
@@ -2485,8 +2413,8 @@
               },
               "spread": -0.5,
               "total": 2.5,
-              "over_odds": "+105",
-              "under_odds": "-130"
+              "over_odds": "+115",
+              "under_odds": "-145"
             },
             {
               "provider": "Bet 365",
